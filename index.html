@@ -1,1234 +1,894 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8"/>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Al Riefqy Dasmito – Software Engineer</title>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Al Riefqy Dasmito — Software Engineer</title>
+  <meta name="description" content="Al Riefqy Dasmito, full-stack software engineer building enterprise web systems with Laravel, ASP.NET and React.">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#A62C17',
+        'on-accent': '#FFFFFF',
+        'teal': '#4338CA',
+        'on-teal': '#FFFFFF',
+        'studio-tint': '#FFEAD5',
+        'coral-tint': '#FFE4E6',
+        'teal-tint': '#E0E7FF',
+        'light-primary': '#4338CA',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E0E7FF',
+        'light-on-primary-container': '#312E81',
+        'light-secondary': '#A62C17',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFE8DF',
+        'light-on-secondary-container': '#8A2411',
+        'light-tertiary': '#0B7A5C',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BE123C',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFE4E6',
+        'light-on-error-container': '#881337',
+        'light-background': '#FFF6EB',
+        'light-on-background': '#1A162E',
+        'light-surface': '#FFF6EB',
+        'light-surface-dim': '#F7E5D0',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFFBF5',
+        'light-surface-container': '#FFFFFF',
+        'light-surface-container-high': '#FFEAD5',
+        'light-surface-container-highest': '#FFD9B3',
+        'light-on-surface': '#1A162E',
+        'light-surface-variant': '#FFEAD5',
+        'light-on-surface-variant': '#554E6E',
+        'light-outline': '#8C6D53',
+        'light-outline-variant': '#E8CBB1',
+        'light-inverse-surface': '#1A162E',
+        'light-inverse-on-surface': '#FFF6EB',
+        'dark-primary': '#4338CA',
+        'dark-on-primary': '#FFFFFF',
+        'dark-primary-container': '#E0E7FF',
+        'dark-on-primary-container': '#312E81',
+        'dark-secondary': '#A62C17',
+        'dark-on-secondary': '#FFFFFF',
+        'dark-secondary-container': '#FFE8DF',
+        'dark-on-secondary-container': '#8A2411',
+        'dark-tertiary': '#0B7A5C',
+        'dark-on-tertiary': '#FFFFFF',
+        'dark-error': '#BE123C',
+        'dark-on-error': '#FFFFFF',
+        'dark-error-container': '#FFE4E6',
+        'dark-on-error-container': '#881337',
+        'dark-background': '#FFF6EB',
+        'dark-on-background': '#1A162E',
+        'dark-surface': '#FFF6EB',
+        'dark-surface-dim': '#F7E5D0',
+        'dark-surface-bright': '#FFFFFF',
+        'dark-surface-container-lowest': '#FFFFFF',
+        'dark-surface-container-low': '#FFFBF5',
+        'dark-surface-container': '#FFFFFF',
+        'dark-surface-container-high': '#FFEAD5',
+        'dark-surface-container-highest': '#FFD9B3',
+        'dark-on-surface': '#1A162E',
+        'dark-surface-variant': '#FFEAD5',
+        'dark-on-surface-variant': '#554E6E',
+        'dark-outline': '#8C6D53',
+        'dark-outline-variant': '#E8CBB1',
+        'dark-inverse-surface': '#1A162E',
+        'dark-inverse-on-surface': '#FFF6EB',
+      },
+      borderRadius: {
+        'none': '0px',
+        'DEFAULT': '12px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Syne"', 'sans-serif'],
+        'headline': ['"Syne"', 'sans-serif'],
+        'title': ['"Syne"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"JetBrains Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '56px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['34px', { lineHeight: '38px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-md': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '400' }],
+        'label-sm': ['10px', { lineHeight: '12px', letterSpacing: '0.5px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'card-flip': '420ms',
+        'drawer-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-flip': '0ms',
+        'drawer-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-flip': 'cubic-bezier(0.2, 0, 0, 1)',
+        'drawer-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Syne:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
   <style>
-    :root {
-      --bg:         #070E1A;
-      --surface:    #0C1828;
-      --surface2:   #122236;
-      --ink:        #DDE8F8;
-      --ink2:       #A6BFDD;
-      --muted:      #7FA8CC;
-      --border:     #1C3352;
-
-      --blue:       #4D8EF5;
-      --blue-dk:    #2562EB;
-      --blue-lt:    #87B4F8;
-      --blue-pale:  rgba(77,142,245,0.13);
-      --blue-glow:  rgba(77,142,245,0.22);
-
-      --teal:       #2DD4BF;
-      --teal-pale:  rgba(45,212,191,0.11);
-      --slate:      #7890B0;
-      --sky:        #67C2F5;
-
-      --shadow-sm:  0 2px 16px rgba(0,4,20,0.45);
-      --shadow-md:  0 8px 32px rgba(0,4,20,0.58);
-      --shadow-lg:  0 20px 60px rgba(0,4,20,0.68);
-      --shadow-blue:0 8px 32px rgba(77,142,245,0.35);
-    }
-
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
-    body {
-      font-family: 'Inter', sans-serif;
-      background: var(--bg);
-      color: var(--ink);
-      line-height: 1.65;
-      overflow-x: hidden;
-    }
-    ::-webkit-scrollbar { width: 5px; }
-    ::-webkit-scrollbar-track { background: var(--bg); }
-    ::-webkit-scrollbar-thumb { background: var(--blue-lt); border-radius: 99px; }
-
-    /* ── PROGRESS BAR ── */
-    #progressBar {
-      position: fixed; top: 0; left: 0; z-index: 300;
-      height: 3px; width: 0%;
-      background: linear-gradient(90deg, var(--blue), var(--teal), var(--sky));
-      transition: width 0.08s linear;
-      border-radius: 0 2px 2px 0;
-      pointer-events: none;
-    }
-
-    /* ── NAV ── */
-    nav {
-      position: fixed; top: 0; left: 0; right: 0; z-index: 200;
-      display: flex; justify-content: space-between; align-items: center;
-      padding: 1rem 4.5rem;
-      background: rgba(7,14,26,0.90);
-      backdrop-filter: blur(20px);
-      border-bottom: 1px solid var(--border);
-      transition: box-shadow 0.3s;
-    }
-    nav.scrolled { box-shadow: var(--shadow-sm); }
-    .nav-logo {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 1.3rem; font-weight: 700;
-      color: var(--ink); text-decoration: none;
-      letter-spacing: -0.01em;
-    }
-    .nav-logo span { color: var(--blue); }
-    .nav-links { display: flex; gap: 2.5rem; list-style: none; align-items: center; }
-    .nav-cv {
-      font-size: 0.75rem; font-weight: 700; letter-spacing: 0.06em;
-      padding: 0.35rem 1rem; border-radius: 6px;
-      background: var(--blue); color: #fff !important;
-      text-decoration: none; transition: all 0.2s;
-    }
-    .nav-cv:hover { background: var(--blue-dk); transform: translateY(-1px); }
-    .nav-cv::after { display: none !important; }
-    .nav-links a {
-      font-size: 0.8rem; font-weight: 600; letter-spacing: 0.08em;
-      text-transform: uppercase; color: var(--muted); text-decoration: none;
-      transition: color 0.2s; position: relative; padding-bottom: 3px;
-    }
-    .nav-links a::after {
-      content: ''; position: absolute; bottom: 0; left: 0;
-      width: 0; height: 2px;
-      background: var(--blue);
-      border-radius: 99px;
-      transition: width 0.25s;
-    }
-    .nav-links a:hover { color: var(--blue); }
-    .nav-links a:hover::after { width: 100%; }
-
-    /* ── HERO ── */
-    #hero {
-      min-height: 100vh;
-      display: grid; grid-template-columns: 1.1fr 0.9fr;
-      align-items: center; gap: 4rem;
-      padding: 8rem 4.5rem 5rem;
-      position: relative; overflow: hidden;
-      background: linear-gradient(160deg, #070E1A 0%, #0A1530 100%);
-    }
-
-    /* Grid lines background */
-    #hero::before {
-      content: '';
-      position: absolute; inset: 0;
-      background-image:
-        linear-gradient(rgba(77,142,245,0.05) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(77,142,245,0.05) 1px, transparent 1px);
-      background-size: 48px 48px;
-      pointer-events: none;
-    }
-    /* Glow orbs */
-    .orb {
-      position: absolute; border-radius: 50%;
-      filter: blur(90px); pointer-events: none;
-    }
-    .orb1 { width: 520px; height: 520px; background: rgba(77,142,245,0.20); top: -120px; right: -80px; animation: drift 10s ease-in-out infinite alternate; }
-    .orb2 { width: 300px; height: 300px; background: rgba(45,212,191,0.13); bottom: -60px; left: 80px; animation: drift 13s ease-in-out infinite alternate-reverse; }
-    @keyframes drift { from { transform: translate(0,0); } to { transform: translate(24px,32px); } }
-
-    .hero-content { position: relative; z-index: 1; }
-    .hero-badge {
-      display: inline-flex; align-items: center; gap: 0.5rem;
-      font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em;
-      text-transform: uppercase; color: var(--blue);
-      background: var(--blue-pale); border: 1px solid rgba(77,142,245,0.25);
-      padding: 0.35rem 1rem; border-radius: 6px;
-      margin-bottom: 1.8rem;
-      animation: fadeUp 0.6s ease both;
-    }
-    .badge-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--blue-lt); animation: blink 1.6s infinite; }
-    @keyframes blink { 0%,100%{opacity:1} 50%{opacity:0.3} }
-
-    .hero-name {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: clamp(2.2rem, 4vw, 3.8rem);
-      font-weight: 700; line-height: 1.08;
-      letter-spacing: -0.02em;
-      color: var(--ink);
-      animation: fadeUp 0.7s 0.1s ease both;
-    }
-    .hero-name .line2 {
-      display: block;
-      background: linear-gradient(90deg, var(--blue), var(--teal), var(--sky), var(--blue));
-      background-size: 300% 100%;
-      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
-      background-clip: text;
-      animation: gradShift 5s ease infinite;
-    }
-    @keyframes gradShift { 0%,100%{background-position:0%} 50%{background-position:100%} }
-    .hero-sub {
-      font-family: 'Inter', sans-serif;
-      font-size: 0.82rem; font-weight: 600;
-      color: var(--muted); letter-spacing: 0.14em;
-      text-transform: uppercase; margin: 0.7rem 0 0;
-      animation: fadeUp 0.7s 0.18s ease both;
-      min-height: 1.3em;
-    }
-    .typed-cursor {
-      display: inline-block; width: 2px; height: 0.85em;
-      background: var(--blue); vertical-align: middle; margin-left: 2px;
-      animation: blink 0.8s step-end infinite;
-    }
-    .hero-lead {
-      font-size: 1rem; color: var(--muted);
-      max-width: 460px; line-height: 1.75;
-      margin: 1.2rem 0 2.4rem;
-      animation: fadeUp 0.7s 0.26s ease both;
-    }
-    .hero-ctas {
-      display: flex; gap: 1rem; flex-wrap: wrap;
-      animation: fadeUp 0.7s 0.34s ease both;
-    }
-    .btn {
-      display: inline-flex; align-items: center; gap: 0.5rem;
-      padding: 0.8rem 1.8rem; border-radius: 8px;
-      font-family: 'Inter', sans-serif;
-      font-size: 0.87rem; font-weight: 600;
-      text-decoration: none; transition: all 0.22s;
-      cursor: pointer; border: none; letter-spacing: 0.02em;
-    }
-    .btn-primary { background: var(--blue); color: #fff; box-shadow: var(--shadow-blue); }
-    .btn-primary:hover { background: var(--blue-dk); transform: translateY(-2px); box-shadow: 0 12px 36px rgba(77,142,245,0.35); }
-    .btn-outline { background: transparent; color: var(--ink2); border: 1.5px solid var(--border); }
-    .btn-outline:hover { border-color: var(--blue); color: var(--blue); transform: translateY(-2px); background: var(--blue-pale); }
-
-    /* Hero Card */
-    .hero-visual { position: relative; z-index: 1; animation: fadeUp 0.8s 0.2s ease both; }
-    .hero-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 2.2rem;
-      box-shadow: var(--shadow-lg);
-      position: relative; overflow: hidden;
-      transition: transform 0.15s ease, box-shadow 0.15s ease;
-      will-change: transform;
-      transform-style: preserve-3d;
-    }
-
-    /* Floating tech tags background */
-    .hero-tags {
-      position: absolute; inset: 0; pointer-events: none; z-index: 0; overflow: hidden;
-    }
-    .hero-tags span {
-      position: absolute; font-size: 0.65rem; font-weight: 700;
-      letter-spacing: 0.12em; text-transform: uppercase;
-      color: rgba(77,142,245,0.09);
-      animation: floatTag linear infinite;
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
       white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
     }
-    @keyframes floatTag { from{transform:translateY(110vh)} to{transform:translateY(-120px)} }
-    .hero-tags span:nth-child(1){left:4%;animation-duration:20s;animation-delay:0s}
-    .hero-tags span:nth-child(2){left:14%;animation-duration:25s;animation-delay:-7s}
-    .hero-tags span:nth-child(3){left:26%;animation-duration:17s;animation-delay:-3s}
-    .hero-tags span:nth-child(4){left:40%;animation-duration:22s;animation-delay:-11s}
-    .hero-tags span:nth-child(5){left:55%;animation-duration:19s;animation-delay:-5s}
-    .hero-tags span:nth-child(6){left:67%;animation-duration:24s;animation-delay:-14s}
-    .hero-tags span:nth-child(7){left:79%;animation-duration:16s;animation-delay:-2s}
-    .hero-tags span:nth-child(8){left:90%;animation-duration:21s;animation-delay:-9s}
-    .hero-card::before {
-      content: '';
-      position: absolute; top: 0; left: 0; right: 0; height: 3px;
-      background: linear-gradient(90deg, var(--blue), var(--teal), var(--sky));
-    }
-    .avatar {
-      width: 80px; height: 80px; border-radius: 16px;
-      background: linear-gradient(135deg, var(--blue-dk), var(--blue-lt));
-      display: flex; align-items: center; justify-content: center;
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 1.8rem; font-weight: 700; color: #fff;
-      margin-bottom: 1.2rem;
-      box-shadow: 0 6px 20px rgba(77,142,245,0.35);
-    }
-    .hero-card h3 {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 1.2rem; font-weight: 700; margin-bottom: 0.2rem;
-    }
-    .hero-card .role-tag {
-      display: inline-block; font-size: 0.72rem; font-weight: 600;
-      background: var(--blue-pale); color: var(--blue);
-      padding: 0.2rem 0.75rem; border-radius: 4px;
-      margin-bottom: 1.6rem; letter-spacing: 0.04em;
-    }
-    .stats-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; }
-    .stat {
-      background: var(--surface2);
-      border-radius: 12px; padding: 0.9rem 1rem;
-      border: 1px solid var(--border);
-      text-align: center;
-    }
-    .stat-n {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 1.8rem; font-weight: 700; line-height: 1;
-      background: linear-gradient(135deg, var(--blue), var(--teal));
-      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
-      background-clip: text;
-    }
-    .stat-l { font-size: 0.68rem; font-weight: 600; color: var(--muted); margin-top: 0.2rem; letter-spacing: 0.04em; }
-    .loc-tag { display: flex; align-items: center; gap: 0.5rem; font-size: 0.78rem; color: var(--muted); margin-top: 1.3rem; }
+    [hidden] { display: none !important; }
 
-    /* ── SECTION BASE ── */
-    section { padding: 6rem 4.5rem; }
-    .ey {
-      font-size: 0.7rem; font-weight: 700; letter-spacing: 0.18em;
-      text-transform: uppercase; color: var(--blue);
-      margin-bottom: 0.5rem;
-      display: flex; align-items: center; gap: 0.6rem;
-    }
-    .ey::before { content: ''; width: 24px; height: 2px; background: var(--blue); border-radius: 99px; }
-    .sh {
-      font-family: 'Inter', sans-serif;
-      font-size: clamp(1.5rem, 2.2vw, 2rem);
-      font-weight: 700; line-height: 1.2;
-      letter-spacing: -0.01em; color: var(--ink);
-      margin-bottom: 0.8rem;
-    }
-    .sh span { color: var(--blue); font-weight: 700; }
-    .sr { width: 48px; height: 3px; background: linear-gradient(90deg, var(--blue), var(--teal)); margin: 1.2rem 0 1.5rem; border-radius: 99px; }
-    .ssub { color: var(--muted); font-size: 0.95rem; max-width: 500px; }
-
-    /* ── ABOUT ── */
-    #about { background: var(--surface); }
-    .about-wrap { display: grid; grid-template-columns: 1fr 1.25fr; gap: 5rem; margin-top: 3rem; align-items: start; }
-    .about-p { color: var(--muted); line-height: 1.85; margin-bottom: 1rem; font-size: 0.94rem; }
-    .about-p.lead { color: var(--ink2); font-size: 1rem; font-weight: 500; }
-    .cinfo { margin-top: 2rem; display: flex; flex-direction: column; gap: 0.6rem; }
-    .ci { display: flex; align-items: center; gap: 0.9rem; font-size: 0.86rem; color: var(--muted); }
-    .ci-icon {
-      width: 32px; height: 32px; border-radius: 8px; flex-shrink: 0;
-      display: flex; align-items: center; justify-content: center;
-      font-size: 0.9rem; background: var(--blue-pale);
-    }
-    .ci a { color: var(--blue); text-decoration: none; }
-    .acard {
-      background: var(--bg); border: 1px solid var(--border);
-      border-radius: 14px; padding: 1.3rem 1.5rem;
-      display: flex; gap: 1.1rem; align-items: flex-start;
-      margin-bottom: 1rem;
-      transition: box-shadow 0.2s, transform 0.2s;
-      border-left: 3px solid var(--blue);
-    }
-    .acard:hover { box-shadow: var(--shadow-md); transform: translateX(5px); }
-    .acard-icon {
-      width: 40px; height: 40px; border-radius: 10px; flex-shrink: 0;
-      display: flex; align-items: center; justify-content: center;
-      font-size: 1.1rem; background: var(--blue-pale);
-    }
-    .acard h4 { font-size: 0.88rem; font-weight: 700; margin-bottom: 0.2rem; color: var(--ink2); }
-    .acard p  { font-size: 0.81rem; color: var(--muted); line-height: 1.6; }
-
-    /* ── EXPERIENCE ── */
-    #experience { background: var(--bg); }
-    .tl { margin-top: 3rem; position: relative; }
-    .tl::before { content: ''; position: absolute; left: 15px; top: 16px; bottom: 16px; width: 1px; background: var(--border); }
-    .tl-item { display: grid; grid-template-columns: 32px 1fr; gap: 2rem; padding-bottom: 2.4rem; }
-    .tl-dot {
-      width: 32px; height: 32px; border-radius: 8px; flex-shrink: 0; z-index: 1;
-      display: flex; align-items: center; justify-content: center; font-size: 0.85rem;
-      background: var(--blue-pale); border: 2px solid var(--blue);
-    }
-    .tl-card {
-      background: var(--surface); border: 1px solid var(--border);
-      border-radius: 16px; padding: 1.8rem 2rem;
-      box-shadow: var(--shadow-sm);
-      position: relative; overflow: hidden;
-      transition: box-shadow 0.2s, transform 0.2s;
-    }
-    .tl-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px; background: linear-gradient(90deg, var(--blue), var(--teal)); }
-    .tl-card:hover { box-shadow: var(--shadow-md); transform: translateY(-3px); }
-    .tlh { display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.3rem; }
-    .tl-role { font-family: 'Space Grotesk', sans-serif; font-size: 1rem; font-weight: 700; color: var(--ink); }
-    .tl-per {
-      font-size: 0.7rem; font-weight: 700; padding: 0.2rem 0.75rem;
-      border-radius: 4px; letter-spacing: 0.05em;
-      background: var(--blue-pale); color: var(--blue);
-    }
-    .tl-co { font-size: 0.84rem; color: var(--muted); margin-bottom: 1rem; }
-    .tlb { list-style: none; display: flex; flex-direction: column; gap: 0.45rem; }
-    .tlb li { font-size: 0.85rem; color: var(--muted); padding-left: 1.2rem; position: relative; line-height: 1.65; }
-    .tlb li::before { content: '▸'; position: absolute; left: 0; color: var(--blue-lt); font-size: 0.75rem; top: 0.2rem; }
-    .tags { display: flex; flex-wrap: wrap; gap: 0.38rem; margin-top: 1.1rem; }
-    .tag {
-      font-size: 0.7rem; font-weight: 600; padding: 0.2rem 0.65rem;
-      border-radius: 4px; background: var(--surface2);
-      color: var(--ink2); border: 1px solid var(--border);
-      letter-spacing: 0.02em;
+    .ambient-glow {
+      background-image:
+        radial-gradient(circle at 80% 18%, rgba(255, 184, 77, 0.34), transparent 46%),
+        radial-gradient(circle at 16% 78%, rgba(255, 118, 118, 0.24), transparent 44%),
+        radial-gradient(circle at 52% 45%, rgba(56, 189, 248, 0.16), transparent 50%);
     }
 
-    /* ── IMPACT STRIP ── */
-    #impact {
-      background: linear-gradient(135deg, #050B16 0%, #0A1E3A 50%, #050B16 100%);
-      padding: 3.5rem 4.5rem;
-      position: relative; overflow: hidden;
+    /* 3D Lanyard Card Flip & Pendulum Physics */
+    .lanyard-scene {
+      perspective: 1200px;
     }
-    #impact::before {
-      content: ''; position: absolute; inset: 0;
-      background-image: linear-gradient(rgba(77,142,245,0.1) 1px, transparent 1px),
-                        linear-gradient(90deg, rgba(77,142,245,0.1) 1px, transparent 1px);
-      background-size: 48px 48px; pointer-events: none;
+    .lanyard-pivot {
+      transform-origin: 50% 0px;
+      will-change: transform;
+      user-select: none;
+      -webkit-user-select: none;
     }
-    .imp-grid {
-      display: grid; grid-template-columns: repeat(4, 1fr);
-      position: relative; z-index: 1;
+    .badge-flipper {
+      transform-style: preserve-3d;
+      transition: transform 420ms cubic-bezier(0.2, 0, 0, 1);
     }
-    .imp-item {
-      text-align: center; padding: 1.5rem 1.2rem;
-      border-right: 1px solid rgba(255,255,255,0.07);
+    .badge-flipper.is-flipped {
+      transform: rotateY(180deg);
     }
-    .imp-item:last-child { border-right: none; }
-    .imp-icon { font-size: 1.6rem; margin-bottom: 0.6rem; }
-    .imp-nums { display: flex; align-items: center; justify-content: center; gap: 0.4rem; margin-bottom: 0.4rem; }
-    .imp-n {
-      font-family: 'Space Grotesk', sans-serif; font-size: 2.6rem; font-weight: 700; line-height: 1;
-      background: linear-gradient(135deg, var(--blue-lt), var(--teal));
-      -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+    .badge-face {
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
     }
-    .imp-n.green {
-      background: linear-gradient(135deg, #4AE89A, #0E9FAF);
-      -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+    .badge-face-back {
+      transform: rotateY(180deg);
     }
-    .imp-arrow { color: rgba(255,255,255,0.3); font-size: 1rem; font-weight: 700; padding: 0 0.1rem; }
-    .imp-label { font-size: 0.72rem; font-weight: 600; color: rgba(232,238,248,0.45); letter-spacing: 0.05em; line-height: 1.4; }
-    @media (max-width: 900px) {
-      #impact { padding: 2.5rem 1.5rem; }
-      .imp-grid { grid-template-columns: repeat(2, 1fr); gap: 0; }
-      .imp-item { border-right: none; border-bottom: 1px solid rgba(255,255,255,0.07); }
-      .imp-item:nth-child(1),.imp-item:nth-child(2) { border-right: 1px solid rgba(255,255,255,0.07); }
-      .imp-item:last-child { border-bottom: none; }
-    }
-    @media (max-width: 500px) {
-      .imp-grid { grid-template-columns: 1fr; }
-      .imp-item { border-right: none !important; }
-    }
-
-    /* ── PROJECTS ── */
-    #projects { background: var(--surface); }
-    .pgrid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 1.6rem; margin-top: 3rem; }
-    .pgrid .pc:not(.pc-featured) { grid-column: span 2; }
-    .pc {
-      background: var(--bg); border: 1px solid var(--border);
-      border-radius: 18px; overflow: hidden;
-      display: flex; flex-direction: column;
-      transition: box-shadow 0.3s, transform 0.3s;
-    }
-    .pc:hover { box-shadow: var(--shadow-lg); transform: translateY(-6px); }
-    .pc.vale:hover  { box-shadow: 0 20px 60px rgba(77,142,245,0.28), 0 0 0 1px rgba(77,142,245,0.18); border-color: rgba(77,142,245,0.3); }
-    .pc.fairtech:hover { box-shadow: 0 20px 60px rgba(45,212,191,0.28), 0 0 0 1px rgba(45,212,191,0.18); border-color: rgba(45,212,191,0.3); }
-
-    /* Featured first project */
-    .pc-featured { flex-direction: row; grid-column: 1 / -1; }
-    .pc-featured .pt { width: 42%; min-height: 300px; height: auto; flex-shrink: 0; }
-    .pc-featured .pb { padding: 2rem 2.4rem; justify-content: flex-start; gap: 0; }
-    .pc-featured .ptitle { font-size: 1.08rem; margin-bottom: 0.6rem; }
-    .pc-featured .pdesc { font-size: 0.84rem; flex: 0; margin-bottom: 0.85rem; }
-    .pc-featured .pt-num { font-size: 3rem; }
-    @media (max-width: 750px) {
-      .pc-featured { flex-direction: column; }
-      .pc-featured .pt { width: 100%; min-height: 220px; }
-    }
-    .pt {
-      width: 100%; height: 260px; overflow: hidden;
-      position: relative; background: var(--surface2);
-      cursor: pointer;
-    }
-    .pt img { width: 100%; height: 100%; object-fit: contain; object-position: center center; transition: transform 0.5s ease; display: block; }
-    .pc:hover .pt img { transform: scale(1.07); }
-    .pt-overlay {
-      position: absolute; inset: 0;
-      background: linear-gradient(to bottom, rgba(13,27,42,0.05) 40%, rgba(13,27,42,0.35));
-    }
-    .pt-badge {
-      position: absolute; top: 0.7rem; right: 0.7rem;
-      font-size: 0.65rem; font-weight: 700; letter-spacing: 0.07em;
-      padding: 0.2rem 0.65rem; border-radius: 4px;
-      background: rgba(77,142,245,0.90); color: #fff;
-    }
-    .pt-num {
-      position: absolute; bottom: 0.7rem; left: 0.8rem;
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 2.2rem; font-weight: 700;
-      color: rgba(255,255,255,0.18); line-height: 1;
-    }
-    .pt-gallery {
-      position: absolute; bottom: 0.7rem; right: 0.7rem;
-      display: flex; align-items: center; gap: 0.3rem;
-      font-size: 0.68rem; font-weight: 700; letter-spacing: 0.03em;
-      padding: 0.25rem 0.6rem; border-radius: 99px;
-      background: rgba(7,14,26,0.65); color: #fff;
-      backdrop-filter: blur(4px);
-    }
-    .pt-zoom {
-      position: absolute; inset: 0;
-      display: flex; align-items: center; justify-content: center;
-      font-size: 1.6rem; color: #fff;
-      opacity: 0; transition: opacity 0.2s;
-      background: rgba(7,14,26,0.28);
-      pointer-events: none;
-    }
-    .pc:hover .pt-zoom { opacity: 1; }
-    .pb { padding: 1.3rem 1.5rem 1.7rem; flex: 1; display: flex; flex-direction: column; }
-    .ptitle { font-family: 'Space Grotesk', sans-serif; font-size: 0.95rem; font-weight: 700; margin-bottom: 0.45rem; color: var(--ink); }
-    .pdesc { font-size: 0.82rem; color: var(--muted); line-height: 1.7; flex: 1; margin-bottom: 0.9rem; }
-    .pimpact {
-      font-size: 0.76rem; font-weight: 600; color: var(--blue);
-      background: var(--blue-pale); border-left: 2px solid var(--blue);
-      border-radius: 0 6px 6px 0; padding: 0.4rem 0.75rem;
-      margin-bottom: 0.85rem; line-height: 1.4;
-    }
-    .pstack { display: flex; flex-wrap: wrap; gap: 0.32rem; }
-
-    /* ── SKILLS ── */
-    #skills { background: var(--bg); }
-    .sgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.3rem; margin-top: 3rem; }
-    .sg {
-      background: var(--surface); border: 1px solid var(--border);
-      border-radius: 16px; padding: 1.5rem 1.7rem;
-      box-shadow: var(--shadow-sm);
-      position: relative; overflow: hidden;
-    }
-    .sg::after {
-      content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 2px;
-      background: linear-gradient(90deg, var(--blue), var(--teal));
-      transform: scaleX(0); transition: transform 0.3s;
-      transform-origin: left;
-    }
-    .sg:hover::after { transform: scaleX(1); }
-    .sgh { display: flex; align-items: center; gap: 0.7rem; margin-bottom: 1.1rem; }
-    .sgi {
-      width: 34px; height: 34px; border-radius: 8px; flex-shrink: 0;
-      display: flex; align-items: center; justify-content: center;
-      font-size: 0.95rem; background: var(--blue-pale);
-    }
-    .sgt { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink2); }
-    .pw { display: flex; flex-wrap: wrap; gap: 0.42rem; }
-    .pill {
-      font-size: 0.77rem; font-weight: 600; padding: 0.26rem 0.8rem;
-      border-radius: 5px; border: 1.5px solid transparent;
-      transition: all 0.18s; cursor: default;
-    }
-    .pill:hover { transform: translateY(-1px); }
-    .pb1 { background: var(--blue-pale);  color: var(--blue-lt);   border-color: rgba(77,142,245,0.25); }
-    .pb2 { background: var(--teal-pale);  color: var(--teal);      border-color: rgba(45,212,191,0.25); }
-    .pb3 { background: var(--surface2);   color: var(--slate);     border-color: var(--border); }
-    .pb1:hover { background: var(--blue); color: #fff; }
-    .pb2:hover { background: var(--teal); color: #fff; }
-    .pb3:hover { background: var(--ink2); color: var(--bg); }
-
-    .lbs { display: flex; flex-direction: column; gap: 0.9rem; }
-    .lb { display: flex; align-items: center; gap: 0.8rem; }
-    .lb-n { font-size: 0.84rem; font-weight: 600; min-width: 80px; color: var(--ink2); }
-    .lb-tr { flex: 1; height: 5px; background: var(--border); border-radius: 99px; overflow: hidden; }
-    .lb-fi { height: 100%; border-radius: 99px; background: linear-gradient(90deg, var(--blue), var(--teal)); width: 0; transition: width 1.2s cubic-bezier(0.4,0,0.2,1); }
-    .lb-lv { font-size: 0.7rem; color: var(--muted); min-width: 48px; text-align: right; font-weight: 600; }
-
-    /* ── EDUCATION ── */
-    #education { background: var(--surface); }
-    .edu-card {
-      background: var(--bg); border: 1px solid var(--border);
-      border-radius: 18px; padding: 2rem 2.2rem; max-width: 660px;
-      display: flex; gap: 1.6rem; align-items: flex-start;
-      box-shadow: var(--shadow-sm); margin-top: 3rem;
-      position: relative; overflow: hidden;
-    }
-    .edu-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px; background: linear-gradient(90deg, var(--blue), var(--teal)); }
-    .edu-icon {
-      width: 58px; height: 58px; border-radius: 14px; flex-shrink: 0;
-      display: flex; align-items: center; justify-content: center;
-      font-size: 1.6rem;
-      background: var(--blue-pale);
-      border: 1px solid rgba(77,142,245,0.2);
-    }
-    .edu-title { font-family: 'Space Grotesk', sans-serif; font-size: 0.97rem; font-weight: 700; margin-bottom: 0.3rem; color: var(--ink); }
-    .edu-meta  { font-size: 0.81rem; color: var(--muted); margin-bottom: 1rem; }
-    .edu-bs { display: flex; flex-wrap: wrap; gap: 0.42rem; }
-    .eb { font-size: 0.7rem; font-weight: 600; padding: 0.2rem 0.65rem; border-radius: 4px; background: var(--blue-pale); color: var(--blue); }
-
-    /* ── CONTACT ── */
-    #contact {
-      background: linear-gradient(160deg, #020810 0%, #061428 100%);
-      color: var(--ink); position: relative; overflow: hidden;
-    }
-    #contact::before {
-      content: ''; position: absolute; inset: 0;
-      background-image: linear-gradient(rgba(77,142,245,0.08) 1px, transparent 1px), linear-gradient(90deg, rgba(77,142,245,0.08) 1px, transparent 1px);
-      background-size: 48px 48px; pointer-events: none;
-    }
-    .corb1 { position: absolute; width: 400px; height: 400px; border-radius: 50%; filter: blur(100px); background: rgba(77,142,245,0.2); top: -100px; right: -80px; }
-    .corb2 { position: absolute; width: 280px; height: 280px; border-radius: 50%; filter: blur(80px); background: rgba(45,212,191,0.15); bottom: -60px; left: 60px; }
-    .ci-wrap { position: relative; z-index: 1; }
-    #contact .ey { color: var(--blue-lt); }
-    #contact .ey::before { background: var(--blue-lt); }
-    #contact .sh { color: var(--ink); }
-    #contact .sh span { color: var(--blue-lt); }
-    #contact .sr { background: linear-gradient(90deg, var(--blue-lt), var(--teal)); }
-    .csub { color: var(--muted); font-size: 0.94rem; margin-bottom: 2.5rem; max-width: 460px; }
-    .cgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 1rem; max-width: 720px; }
-    .cc {
-      display: flex; align-items: center; gap: 1rem;
-      background: rgba(255,255,255,0.03); border: 1px solid var(--border);
-      border-radius: 14px; padding: 1.1rem 1.3rem;
-      text-decoration: none; color: var(--ink2);
-      transition: all 0.22s;
-    }
-    .cc:hover { background: var(--blue-pale); border-color: var(--blue); transform: translateY(-3px); box-shadow: 0 8px 28px rgba(77,142,245,0.25); color: var(--ink); }
-    .cc-ic { width: 40px; height: 40px; border-radius: 10px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; background: var(--blue-pale); }
-    .cc-lbl { font-size: 0.65rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--blue-lt); }
-    .cc-val { font-size: 0.84rem; font-weight: 500; margin-top: 0.1rem; }
-
-    /* ── BACK TO TOP ── */
-    #backTop {
-      position: fixed; bottom: 2rem; right: 2rem; z-index: 150;
-      width: 42px; height: 42px; border-radius: 10px;
-      background: var(--blue); color: #fff;
-      display: flex; align-items: center; justify-content: center;
-      font-size: 1rem; cursor: pointer; border: none;
-      box-shadow: var(--shadow-blue);
-      opacity: 0; transform: translateY(10px);
-      transition: opacity 0.3s, transform 0.3s;
-      pointer-events: none;
-    }
-    #backTop.show { opacity: 1; transform: translateY(0); pointer-events: auto; }
-    #backTop:hover { background: var(--blue-dk); transform: translateY(-2px); }
-
-    footer { text-align: center; padding: 1.5rem; background: #020810; border-top: 1px solid var(--border); font-size: 0.76rem; color: rgba(166,191,221,0.28); }
-
-    /* ── ANIMATIONS ── */
-    @keyframes fadeUp { from { opacity:0; transform:translateY(22px); } to { opacity:1; transform:translateY(0); } }
-    .reveal { opacity:0; transform:translateY(26px); transition: opacity 0.6s ease, transform 0.6s ease; }
-    .reveal.on { opacity:1; transform:translateY(0); }
-    .d1{transition-delay:.08s} .d2{transition-delay:.16s} .d3{transition-delay:.24s}
-
-    /* ── RESPONSIVE ── */
-    @media (max-width: 900px) {
-      nav { padding: 1rem 1.5rem; }
-      section { padding: 4rem 1.5rem; }
-      #hero { grid-template-columns: 1fr; padding: 7rem 1.5rem 3rem; }
-      .hero-visual { display: none; }
-      .about-wrap { grid-template-columns: 1fr; gap: 2.5rem; }
-      .pgrid { grid-template-columns: repeat(2, 1fr); }
-      .pgrid .pc:not(.pc-featured) { grid-column: span 1; }
-      .pgrid .pc:nth-last-child(1),
-      .pgrid .pc:nth-last-child(2) { grid-column: span 1; }
-    }
-    @media (max-width: 600px) {
-      .nav-links { display: none; }
-      .pgrid { grid-template-columns: 1fr; }
-      .pgrid .pc:not(.pc-featured) { grid-column: span 1; }
-      .pgrid .pc:nth-last-child(1),
-      .pgrid .pc:nth-last-child(2) { grid-column: span 1; }
-    }
-
-    /* ── VIDEO MODAL ── */
-    .vmodal-backdrop {
-      display: none; position: fixed; inset: 0; z-index: 9000;
-      background: rgba(4,9,18,0.88); backdrop-filter: blur(6px);
-      align-items: center; justify-content: center;
-    }
-    .vmodal-backdrop.open { display: flex; }
-    .vmodal-box {
-      position: relative; width: min(860px, 92vw);
-      background: var(--surface2); border-radius: 16px;
-      border: 1px solid var(--border); overflow: hidden;
-      box-shadow: 0 32px 80px rgba(0,0,0,0.6);
-      animation: modalIn 0.28s cubic-bezier(0.34,1.3,0.64,1) both;
-    }
-    @keyframes modalIn {
-      from { opacity:0; transform: scale(0.88) translateY(20px); }
-      to   { opacity:1; transform: scale(1) translateY(0); }
-    }
-    .vmodal-ratio { position: relative; padding-bottom: 56.25%; height: 0; }
-    .vmodal-ratio iframe {
-      position: absolute; inset: 0; width: 100%; height: 100%; border: none;
-    }
-    .vmodal-header {
-      display: flex; align-items: center; justify-content: space-between;
-      padding: 1rem 1.4rem; border-bottom: 1px solid var(--border);
-    }
-    .vmodal-title {
-      font-family: 'Space Grotesk', sans-serif; font-weight: 600;
-      font-size: 0.9rem; color: var(--ink);
-    }
-    .vmodal-close {
-      background: none; border: 1px solid var(--border); color: var(--muted);
-      width: 32px; height: 32px; border-radius: 8px; cursor: pointer;
-      font-size: 1.1rem; line-height: 1; display: flex; align-items: center;
-      justify-content: center; transition: color 0.2s, border-color 0.2s;
-    }
-    .vmodal-close:hover { color: var(--ink); border-color: var(--blue); }
-    .demo-btn {
-      display: inline-flex; align-items: center; gap: 0.4rem;
-      margin-top: 0.6rem; margin-bottom: 0.85rem; padding: 0.5rem 1rem;
-      background: linear-gradient(135deg, var(--blue-dk), var(--blue));
-      color: #fff; border: none; border-radius: 8px;
-      font-family: 'Space Grotesk', sans-serif; font-size: 0.8rem; font-weight: 600;
-      cursor: pointer; letter-spacing: 0.02em; text-decoration: none;
-      box-shadow: 0 4px 18px rgba(77,142,245,0.35);
-      transition: transform 0.18s, box-shadow 0.18s;
-    }
-    .demo-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 28px rgba(77,142,245,0.5); }
-    .demo-btn svg { flex-shrink: 0; }
-
-    /* ── IMAGE LIGHTBOX ── */
-    .lightbox-backdrop {
-      display: none; position: fixed; inset: 0; z-index: 9500;
-      background: rgba(2,5,11,0.92); backdrop-filter: blur(8px);
-      align-items: center; justify-content: center;
-    }
-    .lightbox-backdrop.open { display: flex; }
-    .lightbox-stage {
-      position: relative; max-width: 90vw; max-height: 85vh;
-      display: flex; align-items: center; justify-content: center;
-      animation: modalIn 0.25s cubic-bezier(0.34,1.3,0.64,1) both;
-    }
-    .lightbox-stage img {
-      max-width: 90vw; max-height: 85vh; width: auto; height: auto;
-      border-radius: 10px; box-shadow: 0 24px 70px rgba(0,0,0,0.6);
-      display: block;
-    }
-    .lightbox-counter {
-      position: absolute; bottom: -2.2rem; left: 50%; transform: translateX(-50%);
-      font-size: 0.78rem; font-weight: 600; color: var(--ink2);
-      letter-spacing: 0.04em; white-space: nowrap;
-    }
-    .lightbox-close {
-      position: fixed; top: 1.6rem; right: 1.8rem; z-index: 9600;
-      width: 42px; height: 42px; border-radius: 10px;
-      background: rgba(255,255,255,0.06); border: 1px solid var(--border);
-      color: var(--ink); font-size: 1.3rem; line-height: 1; cursor: pointer;
-      display: flex; align-items: center; justify-content: center;
-      transition: background 0.2s, border-color 0.2s;
-    }
-    .lightbox-close:hover { background: var(--blue-pale); border-color: var(--blue); }
-    .lightbox-nav {
-      position: fixed; top: 50%; transform: translateY(-50%); z-index: 9600;
-      width: 48px; height: 48px; border-radius: 50%;
-      background: rgba(255,255,255,0.06); border: 1px solid var(--border);
-      color: var(--ink); font-size: 1.5rem; line-height: 1; cursor: pointer;
-      display: flex; align-items: center; justify-content: center;
-      transition: background 0.2s, border-color 0.2s, transform 0.2s;
-    }
-    .lightbox-nav:hover { background: var(--blue-pale); border-color: var(--blue); transform: translateY(-50%) scale(1.08); }
-    .lightbox-prev { left: 1.8rem; }
-    .lightbox-next { right: 1.8rem; }
-    @media (max-width: 700px) {
-      .lightbox-nav { width: 40px; height: 40px; font-size: 1.25rem; }
-      .lightbox-prev { left: 0.6rem; }
-      .lightbox-next { right: 0.6rem; }
-      .lightbox-close { top: 1rem; right: 1rem; }
-    }
-
   </style>
 </head>
-<body>
-
-<div id="progressBar"></div>
-
-<!-- NAV -->
-<nav id="nav">
-  <a class="nav-logo" href="#hero"><span>Al </span>Riefqy</a>
-  <ul class="nav-links">
-    <li><a href="#about">About</a></li>
-    <li><a href="#experience">Experience</a></li>
-    <li><a href="#projects">Projects</a></li>
-    <li><a href="#skills">Skills</a></li>
-    <li><a href="#contact">Contact</a></li>
-    <li><a class="nav-cv" href="assets/Resume Al 2025.pdf" download>↓ CV</a></li>
-  </ul>
-</nav>
-
-<!-- HERO -->
-<section id="hero">
-  <div class="orb orb1"></div>
-  <div class="orb orb2"></div>
-  <div class="hero-tags" aria-hidden="true">
-    <span>Laravel</span><span>Docker</span><span>React</span><span>MySQL</span>
-    <span>ASP.NET</span><span>PHP</span><span>jQuery</span><span>MSSQL</span>
-  </div>
-  <div class="hero-content">
-    <div class="hero-badge"><span class="badge-dot"></span> Available for new opportunities</div>
-    <h1 class="hero-name">
-      Al Riefqy
-      <span class="line2">Dasmito</span>
-    </h1>
-    <p class="hero-sub"><span id="typed-role"></span><span class="typed-cursor"></span></p>
-    <p class="hero-lead">6+ years building scalable enterprise web systems - from backend architecture and database design to full production deployment.</p>
-    <div class="hero-ctas">
-      <a class="btn btn-primary" href="#projects">View Projects ↓</a>
-      <a class="btn btn-outline" href="#contact">Get in Touch →</a>
-      <a class="btn btn-outline" href="assets/Resume Al 2025.pdf" download style="font-size:0.82rem;padding:0.72rem 1.3rem">↓ Download CV</a>
-    </div>
-  </div>
-  <div class="hero-visual">
-    <div class="hero-card">
-      <div class="avatar">AR</div>
-      <h3>Al Riefqy Dasmito</h3>
-      <span class="role-tag">IT SOFTWARE ENGINEER</span>
-      <div class="stats-grid">
-        <div class="stat"><div class="stat-n" data-count="6" data-suffix="+">0</div><div class="stat-l">Years Experience</div></div>
-        <div class="stat"><div class="stat-n" data-count="78" data-suffix="%">0</div><div class="stat-l">Efficiency Gain · PT Vale</div></div>
-        <div class="stat"><div class="stat-n" data-count="100" data-suffix="+">0</div><div class="stat-l">Jira Tickets · Fairtech</div></div>
-        <div class="stat"><div class="stat-n" style="font-size:1rem;-webkit-text-fill-color:unset;background:none;color:var(--blue-lt)">Full-Stack</div><div class="stat-l">Arch. to Deploy</div></div>
-      </div>
-      <div class="loc-tag">📍 Takalar, South Sulawesi, Indonesia</div>
-    </div>
-  </div>
-</section>
-
-<!-- IMPACT STRIP -->
-<section id="impact">
-  <div class="imp-grid">
-    <div class="imp-item reveal">
-      <div class="imp-icon">⚡</div>
-      <div class="imp-nums">
-        <span class="imp-n" data-count="17" data-suffix="%">0%</span>
-        <span class="imp-arrow">→</span>
-        <span class="imp-n green" data-count="78" data-suffix="%">0%</span>
-      </div>
-      <div class="imp-label">EPC Process Efficiency · PT Vale</div>
-    </div>
-    <div class="imp-item reveal d1">
-      <div class="imp-icon">🎟</div>
-      <div class="imp-nums"><span class="imp-n" data-count="100" data-suffix="+">0</span></div>
-      <div class="imp-label">Jira Tickets Delivered · Fairtech SG</div>
-    </div>
-    <div class="imp-item reveal d2">
-      <div class="imp-icon">🏗</div>
-      <div class="imp-nums"><span class="imp-n" data-count="5" data-suffix="">0</span></div>
-      <div class="imp-label">Internal Tools · In Production</div>
-    </div>
-    <div class="imp-item reveal d3">
-      <div class="imp-icon">⏱</div>
-      <div class="imp-nums"><span class="imp-n" data-count="6" data-suffix="+">0</span></div>
-      <div class="imp-label">Years Building Enterprise Systems</div>
-    </div>
-  </div>
-</section>
-
-<!-- ABOUT -->
-<section id="about">
-  <div class="ey">About Me</div>
-  <h2 class="sh">Engineer who <span>ships</span> things</h2>
-  <div class="sr"></div>
-  <div class="about-wrap">
-    <div class="reveal">
-      <p class="about-p lead">Software developer with 6+ years building production systems that replace manual workflows — in EPC, finance, and project management.</p>
-      <p class="about-p">At PT Vale Indonesia, I own the full cycle: architecture, development, and deployment. My most impactful project cut a manual Excel-based cost estimation process from months to days, lifting department efficiency from 17% to 78%.</p>
-      <p class="about-p">Previously at Fairtech Pte. Ltd. (Singapore), I worked fully remotely — shipping 100+ features for Canon Asia and Guide Michelin Europe in an Agile team across time zones. I'm now looking to build products that reach wider audiences.</p>
-      <div class="cinfo">
-        <div class="ci"><div class="ci-icon">📍</div><span>Takalar, South Sulawesi, Indonesia</span></div>
-        <div class="ci"><div class="ci-icon">✉️</div><span><a href="mailto:alriefqy@gmail.com">alriefqy@gmail.com</a></span></div>
-        <div class="ci"><div class="ci-icon">📱</div><span>+62 899 889 4496</span></div>
-        <div class="ci"><div class="ci-icon">🎓</div><span>B.Eng. Informatics · Hasanuddin University · GPA 3.50</span></div>
-      </div>
-    </div>
-    <div>
-      <div class="acard reveal d1">
-        <div class="acard-icon">🏭</div>
-        <div><h4>Enterprise Impact</h4><p>Boosted EPC process efficiency 17%→78% at PT Vale Indonesia by digitizing manual workflows into a production-grade full-stack web app.</p></div>
-      </div>
-      <div class="acard reveal d2">
-        <div class="acard-icon">🌏</div>
-        <div><h4>International Experience</h4><p>Delivered backend systems for Canon Asia and Guide Michelin Europe at Fairtech Pte. Ltd. (Singapore) — high-traffic global platforms.</p></div>
-      </div>
-      <div class="acard reveal d3">
-        <div class="acard-icon">⚙️</div>
-        <div><h4>Full-Stack to Production</h4><p>Migrated Laravel+MySQL to .NET+MSSQL on Windows Server IIS. Manages Docker-based production servers for all Engineering & Project Services Department applications.</p></div>
-      </div>
-      <div class="acard reveal">
-        <div class="acard-icon">🏆</div>
-        <div><h4>Academic Achievements</h4><p>3rd Place Hackathon · 2nd Place Web Design · Assistant Lecturer in Web Programming at Hasanuddin University.</p></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- EXPERIENCE -->
-<section id="experience">
-  <div class="ey">Work History</div>
-  <h2 class="sh">Professional <span>Experience</span></h2>
-  <div class="sr"></div>
-  <div class="tl">
-    <div class="tl-item reveal">
-      <div><div class="tl-dot">🏭</div></div>
-      <div class="tl-card">
-        <div class="tlh">
-          <div class="tl-role">IT Software Engineer</div>
-          <div class="tl-per">Jan 2022 – Present</div>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary selection:text-light-on-primary">
+  <div class="min-h-screen flex flex-col">
+    <!-- Top Navigation Bar -->
+    <header class="w-full border-b border-light-outline-variant bg-light-surface/95 backdrop-blur px-page-margin lg:px-gutter-xl py-gutter-md sticky top-0 z-30">
+      <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md">
+          <a href="#" class="font-display font-bold text-title-md tracking-tight text-light-on-surface flex items-center gap-gutter-sm">
+            <span class="w-2.5 h-2.5 rounded-full bg-light-primary inline-block" aria-hidden="true"></span>
+            <span>Al Riefqy</span>
+          </a>
+          <span class="hidden sm:inline-flex items-center gap-gutter-sm rounded-full border border-light-outline-variant bg-light-surface-container px-3.5 py-1 font-body text-body-sm text-light-primary">
+            <span class="w-1.5 h-1.5 rounded-full bg-light-primary inline-block" aria-hidden="true"></span>
+            <span>Available for new opportunities</span>
+          </span>
         </div>
-        <div class="tl-co">PT Vale Indonesia Tbk. · Sorowako, Indonesia</div>
-        <ul class="tlb">
-          <li>Boosted process cycle efficiency from 17% to 78% by digitizing manual business workflows into web applications using PHP Laravel and ASP.NET.</li>
-          <li>Migrated a full Laravel + MySQL system to .NET + MSSQL and deployed on Windows Server via IIS.</li>
-          <li>Deployed and managed all production web servers using Docker on the company's local infrastructure.</li>
-          <li>Conducted bug fixing, log monitoring with Kibana, and database query optimization to maintain system reliability.</li>
-          <li>Delivered training and onboarding sessions for new applications, improving company-wide employee productivity.</li>
-          <li>Collaborated directly with managers to define specifications and deliver business-aligned solutions on schedule.</li>
-        </ul>
-        <div class="tags"><span class="tag">PHP Laravel</span><span class="tag">ASP.NET</span><span class="tag">React JS</span><span class="tag">MySQL</span><span class="tag">MSSQL</span><span class="tag">Docker</span><span class="tag">Windows Server / IIS</span><span class="tag">Supabase</span></div>
+        <nav aria-label="Primary" class="flex flex-wrap items-center gap-gutter-lg">
+          <a href="#projects" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Projects</a>
+          <a href="#case-studies" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Case Studies</a>
+          <a href="#experience" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Experience</a>
+          <a href="assets/Resume Al 2025.pdf" download class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">CV ↓</a>
+          <a href="#contact" class="font-body text-body-sm font-medium text-light-primary hover:text-light-on-surface transition-colors duration-state-change">Say Hello</a>
+        </nav>
       </div>
-    </div>
-    <div class="tl-item reveal">
-      <div><div class="tl-dot">🌏</div></div>
-      <div class="tl-card">
-        <div class="tlh">
-          <div class="tl-role">Software Engineer</div>
-          <div class="tl-per">May 2019 – Aug 2021</div>
+    </header>
+
+    <main class="flex-1 flex flex-col bg-light-surface">
+      <!-- Hero with hanging lanyard -->
+      <section aria-label="Introduction" class="w-full bg-studio-tint ambient-glow border-b border-light-outline-variant px-page-margin lg:px-gutter-xl pb-section pt-0 relative overflow-hidden">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <div class="lg:col-span-7 pt-section flex flex-col gap-gutter-lg order-2 lg:order-1">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="inline-flex flex-wrap items-center gap-gutter-sm font-label text-label-md text-accent">
+                <span>Takalar, South Sulawesi, Indonesia</span>
+                <span class="text-light-outline-variant">·</span>
+                <span>6+ years building enterprise systems</span>
+              </div>
+              <h1 class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance">Hi, I'm Al Riefqy. I build web systems that replace manual workflows.</h1>
+              <p class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty">Full-stack engineer at PT Vale Indonesia, owning the full cycle: architecture, development and deployment. My cost estimate system took a manual Excel process from months to days, lifting EPC department efficiency from 17% to 78%. Before that I shipped 100+ features remotely for Canon Asia and Guide Michelin Europe.</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-gutter-md">
+              <a href="#projects" class="inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary font-body font-semibold text-body-sm px-gutter-lg py-3 rounded-full hover:bg-light-on-surface transition-colors duration-state-change">
+                <span>View Projects</span>
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_downward</span>
+              </a>
+              <a href="assets/Resume Al 2025.pdf" download class="inline-flex items-center justify-center bg-light-surface text-light-on-surface border border-light-outline-variant font-body font-medium text-body-sm px-gutter-lg py-3 rounded-full hover:border-light-primary transition-colors duration-state-change">
+                <span>Download CV</span>
+              </a>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md pt-gutter-lg border-t border-light-outline-variant">
+              <div class="bg-light-surface/80 border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md uppercase text-light-on-surface-variant">Backend</span>
+                <span class="font-body text-body-sm font-medium text-light-on-surface">Laravel, ASP.NET, Grails</span>
+              </div>
+              <div class="bg-light-surface/80 border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md uppercase text-light-on-surface-variant">Frontend &amp; Ops</span>
+                <span class="font-body text-body-sm font-medium text-light-on-surface">React, Next.js, Docker, IIS</span>
+              </div>
+              <div class="bg-light-surface/80 border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md uppercase text-light-on-surface-variant">Impact</span>
+                <span class="font-body text-body-sm font-medium text-light-primary tabular-nums">17% → 78% · 100+ tickets</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hanging lanyard pass -->
+          <div id="lanyard-stage" class="lg:col-span-5 flex flex-col items-center relative z-20 order-1 lg:order-2">
+            <div class="lanyard-scene w-full max-w-[290px] flex flex-col items-center">
+              <div id="lanyard-pivot" class="lanyard-pivot w-full flex flex-col items-center cursor-grab active:cursor-grabbing" title="Drag or click to swing lanyard">
+                <div class="w-8 h-12 bg-light-primary border-x border-light-surface flex flex-col items-center justify-between py-1.5 relative overflow-hidden">
+                  <span class="font-label text-[9px] font-bold tracking-widest text-light-on-primary -rotate-90 whitespace-nowrap select-none">RIEFQY</span>
+                  <div class="w-full h-1 bg-light-surface/20"></div>
+                </div>
+                <div class="w-10 h-5 bg-light-surface-container-high border border-light-outline-variant rounded-t-sm flex items-center justify-center">
+                  <div class="w-5 h-1.5 rounded-full bg-light-primary"></div>
+                </div>
+                <div id="badge-flipper" class="badge-flipper relative w-full min-h-[372px] mt-[-1px]">
+                  <!-- Front -->
+                  <div id="badge-face-front" class="badge-face w-full bg-light-surface border border-light-outline-variant rounded-lg shadow-2xl p-5 flex flex-col gap-4">
+                    <div class="flex items-center justify-between border-b border-light-outline-variant pb-2.5">
+                      <span class="font-label text-label-md text-light-on-surface-variant">Engineer Pass</span>
+                      <div class="w-9 h-2 rounded-full bg-light-surface-container border border-light-outline-variant"></div>
+                      <span class="font-label text-label-md text-light-primary">Say Hi</span>
+                    </div>
+                    <div class="w-full aspect-square bg-teal-tint border border-light-outline-variant rounded-md overflow-hidden relative flex items-center justify-center">
+                      <span class="font-display font-extrabold text-[96px] leading-none text-light-primary select-none" aria-hidden="true">AR</span>
+                      <div class="absolute bottom-2 left-2 bg-light-surface/90 border border-light-outline-variant rounded-full px-2.5 py-0.5 font-label text-label-sm text-light-primary">ID · 6+ yrs</div>
+                    </div>
+                    <div class="flex flex-col gap-1">
+                      <span class="font-headline text-headline-md text-light-on-surface">Al Riefqy Dasmito</span>
+                      <span class="font-body text-body-sm font-medium text-accent">IT Software Engineer</span>
+                    </div>
+                    <div class="flex items-center justify-between border-t border-light-outline-variant pt-3">
+                      <span class="font-label text-label-md leading-none text-light-on-surface-variant">Laravel · .NET · React</span>
+                      <span class="font-label text-label-md leading-none text-light-primary">Full-Stack</span>
+                    </div>
+                  </div>
+                  <!-- Back -->
+                  <div id="badge-face-back" hidden class="badge-face badge-face-back absolute inset-0 w-full bg-light-surface-container-high border border-light-outline-variant rounded-lg shadow-2xl p-5 flex flex-col justify-between">
+                    <div class="flex items-center justify-between border-b border-light-outline-variant pb-2.5">
+                      <span class="font-label text-label-md text-light-on-surface-variant">About Me</span>
+                      <span class="font-label text-label-md text-light-primary">Available</span>
+                    </div>
+                    <div class="flex flex-col gap-3">
+                      <div class="flex items-center justify-between border-b border-light-outline-variant pb-2">
+                        <span class="font-body text-body-sm text-light-on-surface-variant">Focus</span>
+                        <span class="font-body text-body-sm font-medium text-light-on-surface">Enterprise tools</span>
+                      </div>
+                      <div class="flex items-center justify-between border-b border-light-outline-variant pb-2">
+                        <span class="font-body text-body-sm text-light-on-surface-variant">Best impact</span>
+                        <span class="font-label text-label-md text-light-primary tabular-nums">17% → 78%</span>
+                      </div>
+                      <div class="flex items-center justify-between border-b border-light-outline-variant pb-2">
+                        <span class="font-body text-body-sm text-light-on-surface-variant">Frontend</span>
+                        <span class="font-body text-body-sm font-medium text-light-on-surface">React · Next · jQuery</span>
+                      </div>
+                      <div class="flex items-center justify-between border-b border-light-outline-variant pb-2">
+                        <span class="font-body text-body-sm text-light-on-surface-variant">Backend</span>
+                        <span class="font-body text-body-sm font-medium text-light-on-surface">Laravel · .NET · Grails</span>
+                      </div>
+                      <div class="flex items-center justify-between">
+                        <span class="font-body text-body-sm text-light-on-surface-variant">Email</span>
+                        <span class="font-label text-label-md text-accent">alriefqy@gmail.com</span>
+                      </div>
+                    </div>
+                    <div class="pt-3 border-t border-light-outline-variant flex items-center justify-between">
+                      <span class="font-body text-body-sm text-light-on-surface-variant">Always happy to chat</span>
+                      <span id="badge-year" class="font-label text-label-md text-light-on-surface-variant">2026</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="mt-gutter-md flex items-center gap-gutter-md">
+                <span class="font-body text-body-sm text-light-on-surface-variant">Drag to swing</span>
+                <button id="flip-badge-btn" type="button" class="inline-flex items-center justify-center gap-gutter-sm rounded-full border border-light-outline-variant bg-light-surface px-4 py-1.5 font-body text-body-sm font-medium text-light-primary hover:border-light-primary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">flip</span>
+                  <span>Flip Pass</span>
+                </button>
+              </div>
+            </div>
+          </div>
         </div>
-        <div class="tl-co">Fairtech Pte. Ltd. · Singapore (Remote)</div>
-        <ul class="tlb">
-          <li>Developed and maintained website backends for Canon Asia and Guide Michelin Europe — high-traffic international platforms.</li>
-          <li>Completed 100+ Jira tickets over two years: feature development, bug fixes, and performance improvements.</li>
-          <li>Integrated Algolia search for fast, relevant content discovery across enterprise web properties.</li>
-          <li>Participated in daily stand-ups and sprint reviews in an Agile / Scrum team environment.</li>
-          <li>Collaborated cross-functionally with designers and product managers to deliver polished solutions.</li>
-        </ul>
-        <div class="tags"><span class="tag">Java</span><span class="tag">Groovy / Grails</span><span class="tag">JavaScript</span><span class="tag">jQuery</span><span class="tag">Algolia</span><span class="tag">MySQL</span><span class="tag">Agile / Scrum</span><span class="tag">Kibana</span></div>
+      </section>
+
+      <!-- 01 · Selected Work -->
+      <section id="projects" class="w-full bg-light-surface border-b border-light-outline-variant px-page-margin lg:px-gutter-xl py-section">
+        <div class="max-w-6xl mx-auto flex flex-col gap-gutter-lg">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-lg">
+            <div>
+              <span class="font-label text-label-md text-light-primary">01 · Selected Work</span>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface mt-1">Things I've Built</h2>
+            </div>
+            <div class="flex flex-wrap items-center gap-gutter-sm" role="tablist" aria-label="Filter projects by company">
+              <button type="button" role="tab" aria-selected="true" data-filter="all" class="project-filter-tab rounded-full bg-light-primary text-light-on-primary font-body font-semibold text-body-sm px-4 py-2 transition-colors duration-state-change">All (8)</button>
+              <button type="button" role="tab" aria-selected="false" data-filter="vale" class="project-filter-tab rounded-full bg-light-surface-container border border-light-outline-variant text-light-on-surface-variant hover:text-light-on-surface font-body text-body-sm px-4 py-2 transition-colors duration-state-change">PT Vale (6)</button>
+              <button type="button" role="tab" aria-selected="false" data-filter="fairtech" class="project-filter-tab rounded-full bg-light-surface-container border border-light-outline-variant text-light-on-surface-variant hover:text-light-on-surface font-body text-body-sm px-4 py-2 transition-colors duration-state-change">Fairtech (2)</button>
+            </div>
+          </div>
+
+          <div id="project-grid" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+            <!-- MR Digital -->
+            <article data-category="vale" class="project-card bg-light-surface-container border border-light-outline-variant rounded-lg hover:border-light-primary transition-colors p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-md">
+                <button type="button" class="shot w-full h-48 bg-light-surface border border-light-outline-variant rounded-md overflow-hidden cursor-zoom-in" data-images='["assets/mr-digital.png"]' aria-label="Enlarge MR Digital screenshot">
+                  <img src="assets/mr-digital.png" alt="MR Digital dashboard" loading="lazy" class="w-full h-full object-cover object-top">
+                </button>
+                <div class="flex items-start justify-between gap-gutter-md">
+                  <div>
+                    <h3 class="font-title text-title-md text-light-on-surface">MR Digital: Material Requisition System</h3>
+                    <span class="font-label text-label-md text-accent">ASP.NET Core 8 · EF Core · MSSQL · Tailwind</span>
+                  </div>
+                  <span class="shrink-0 bg-light-surface border border-light-outline-variant rounded-full px-3 py-1 font-label text-label-sm text-light-primary">New</span>
+                </div>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Digital material requisitions for mining operations. Requesters raise MRs and route them through a multi-stage sign-off chain (technical review, project controller, coordinator), with an approval inbox, live "where is my MR" tracking, stock and packages, acting approvers, daily approval digests, an activity log and Excel export. Supports Windows and app-owned logins.</p>
+              </div>
+              <footer class="flex items-center justify-between pt-gutter-md border-t border-light-outline-variant">
+                <span class="font-label text-label-md text-light-tertiary">PT Vale Indonesia</span>
+                <a href="#case-studies" class="case-trigger font-body text-body-sm font-medium text-light-on-surface hover:text-light-primary transition-colors" data-study="panel-study-mr">Read story →</a>
+              </footer>
+            </article>
+
+            <!-- Taxibook -->
+            <article data-category="vale" class="project-card bg-light-surface-container border border-light-outline-variant rounded-lg hover:border-light-primary transition-colors p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-md">
+                <button type="button" class="shot relative w-full h-48 bg-light-surface border border-light-outline-variant rounded-md overflow-hidden cursor-zoom-in" data-images='["assets/Taxibook.png","assets/Taxibook New Booking.png","assets/Taxibook Map Picker.png","assets/Taxibook Dispatch Board.png","assets/Taxibook Fleet Management.png","assets/Taxibook Trip Report.png"]' aria-label="Open Taxibook screenshots">
+                  <img src="assets/Taxibook.png" alt="Taxibook staff transport app" loading="lazy" class="w-full h-full object-cover object-top">
+                  <span class="absolute bottom-2 right-2 bg-light-surface/90 border border-light-outline-variant rounded-full px-2.5 py-0.5 font-label text-label-sm text-light-primary">6 screens</span>
+                </button>
+                <div class="flex items-start justify-between gap-gutter-md">
+                  <div>
+                    <h3 class="font-title text-title-md text-light-on-surface">Taxibook: Staff Transport Booking &amp; Dispatch</h3>
+                    <span class="font-label text-label-md text-accent">Next.js · React · Supabase · Vercel</span>
+                  </div>
+                  <span class="shrink-0 bg-light-surface border border-light-outline-variant rounded-full px-3 py-1 font-label text-label-sm text-light-primary">Live</span>
+                </div>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Mobile-first booking and dispatch replacing the whiteboard-and-verbal-request system for company transport at PT Vale's Sorowako site. Staff book from their phone, coordinators assign drivers on a live map, and fleet managers track every vehicle and trip in real time.</p>
+              </div>
+              <footer class="flex items-center justify-between pt-gutter-md border-t border-light-outline-variant">
+                <a href="https://taxibook-app.vercel.app/" target="_blank" rel="noopener" class="font-label text-label-md text-light-tertiary hover:text-light-primary">View live demo ↗</a>
+                <a href="#case-studies" class="case-trigger font-body text-body-sm font-medium text-light-on-surface hover:text-light-primary transition-colors" data-study="panel-study-taxi">Read story →</a>
+              </footer>
+            </article>
+
+            <!-- Cost Estimate -->
+            <article data-category="vale" class="project-card bg-light-surface-container border border-light-outline-variant rounded-lg hover:border-light-primary transition-colors p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-md">
+                <button type="button" class="shot w-full h-48 bg-light-surface border border-light-outline-variant rounded-md overflow-hidden cursor-zoom-in" data-images='["assets/Cost Estimate.png"]' aria-label="Enlarge Cost Estimate screenshot">
+                  <img src="assets/Cost Estimate.png" alt="Web-based cost estimate system" loading="lazy" class="w-full h-full object-cover object-top">
+                </button>
+                <div class="flex items-start justify-between gap-gutter-md">
+                  <div>
+                    <h3 class="font-title text-title-md text-light-on-surface">Web-Based Cost Estimate System</h3>
+                    <span class="font-label text-label-md text-accent">Laravel · jQuery · MySQL</span>
+                  </div>
+                  <span class="shrink-0 bg-light-surface border border-light-outline-variant rounded-full px-3 py-1 font-label text-label-sm text-light-primary tabular-nums">17% → 78%</span>
+                </div>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Fully digitized project cost estimation replacing a legacy Excel workflow. Integrates the Indonesian Calendar API and gives real-time WBS breakdowns by discipline, volume and cost structure (labor, tools, material).</p>
+              </div>
+              <footer class="flex items-center justify-between pt-gutter-md border-t border-light-outline-variant">
+                <span class="font-label text-label-md text-light-tertiary">EPC process efficiency</span>
+                <a href="#case-studies" class="case-trigger font-body text-body-sm font-medium text-light-on-surface hover:text-light-primary transition-colors" data-study="panel-study-cost">Read story →</a>
+              </footer>
+            </article>
+
+            <!-- Capital Budget Proposal -->
+            <article data-category="vale" class="project-card bg-light-surface-container border border-light-outline-variant rounded-lg hover:border-light-primary transition-colors p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-md">
+                <button type="button" class="shot w-full h-48 bg-light-surface border border-light-outline-variant rounded-md overflow-hidden cursor-zoom-in" data-images='["assets/Risk Ranking BC Submission.png"]' aria-label="Enlarge Capital Budget Proposal screenshot">
+                  <img src="assets/Risk Ranking BC Submission.png" alt="Capital budget proposal system" loading="lazy" class="w-full h-full object-cover object-top">
+                </button>
+                <div>
+                  <h3 class="font-title text-title-md text-light-on-surface">Capital Budget Proposal System (5-Year)</h3>
+                  <span class="font-label text-label-md text-accent">ASP.NET · Chart.js · jQuery · MSSQL</span>
+                </div>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Company-wide platform for submitting and tracking 5-year capital budget proposals across all operational areas, with interactive charts, a risk matrix and cost estimate overlays.</p>
+              </div>
+              <footer class="pt-gutter-md border-t border-light-outline-variant">
+                <span class="font-label text-label-md text-light-tertiary">Helps management review capital investment decisions</span>
+              </footer>
+            </article>
+
+            <!-- INSTALL -->
+            <article data-category="vale" class="project-card bg-light-surface-container border border-light-outline-variant rounded-lg hover:border-light-primary transition-colors p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-md">
+                <button type="button" class="shot w-full h-48 bg-light-surface border border-light-outline-variant rounded-md overflow-hidden cursor-zoom-in" data-images='["assets/Instrument Index.png"]' aria-label="Enlarge INSTALL screenshot">
+                  <img src="assets/Instrument Index.png" alt="INSTALL instrument index platform" loading="lazy" class="w-full h-full object-cover object-top">
+                </button>
+                <div>
+                  <h3 class="font-title text-title-md text-light-on-surface">INSTALL: Instrument Index Platform</h3>
+                  <span class="font-label text-label-md text-accent">Laravel · React · Filament · MySQL</span>
+                </div>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Centralized platform to request and manage instrument loop numbers for P&amp;ID drawings. Prevents duplicate assignments and supports field scanning for validation during commissioning and inspection.</p>
+              </div>
+              <footer class="pt-gutter-md border-t border-light-outline-variant">
+                <span class="font-label text-label-md text-light-tertiary">Standardized instrument data across all areas</span>
+              </footer>
+            </article>
+
+            <!-- Budget Dashboard -->
+            <article data-category="vale" class="project-card bg-light-surface-container border border-light-outline-variant rounded-lg hover:border-light-primary transition-colors p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-md">
+                <button type="button" class="shot w-full h-48 bg-light-surface border border-light-outline-variant rounded-md overflow-hidden cursor-zoom-in" data-images='["assets/Capital Forecasting.png"]' aria-label="Enlarge Budget Dashboard screenshot">
+                  <img src="assets/Capital Forecasting.png" alt="Capital budget distribution dashboard" loading="lazy" class="w-full h-full object-cover object-top">
+                </button>
+                <div>
+                  <h3 class="font-title text-title-md text-light-on-surface">Capital Budget Distribution Dashboard</h3>
+                  <span class="font-label text-label-md text-accent">Laravel · React · Inertia · Ag Grid · Pusher</span>
+                </div>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Real-time dashboard for capital investment allocation 2025–2029. Compares approved vs planned budgets with auto-count logic, live updates via Pusher and an interactive Ag Grid data grid.</p>
+              </div>
+              <footer class="pt-gutter-md border-t border-light-outline-variant">
+                <span class="font-label text-label-md text-light-tertiary">Prevents over-budgeting in sustaining investment</span>
+              </footer>
+            </article>
+
+            <!-- Canon CPS -->
+            <article data-category="fairtech" class="project-card bg-light-surface-container border border-light-outline-variant rounded-lg hover:border-light-primary transition-colors p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-start justify-between gap-gutter-md">
+                  <div>
+                    <h3 class="font-title text-title-md text-light-on-surface">Canon Professional Service (CPS) Platform</h3>
+                    <span class="font-label text-label-md text-accent">Java · Grails · Groovy · jQuery · MySQL</span>
+                  </div>
+                  <span class="shrink-0 bg-light-surface border border-light-outline-variant rounded-full px-3 py-1 font-label text-label-sm text-light-primary">Canon Asia</span>
+                </div>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Online membership management for Canon's professional photographer services across Asia: Gold/Silver benefit comparison, product registration, priority repair tracking, discounts and free service entitlements.</p>
+              </div>
+              <footer class="pt-gutter-md border-t border-light-outline-variant">
+                <span class="font-label text-label-md text-light-tertiary">Fairtech Pte. Ltd. · Singapore</span>
+              </footer>
+            </article>
+
+            <!-- Michelin -->
+            <article data-category="fairtech" class="project-card bg-light-surface-container border border-light-outline-variant rounded-lg hover:border-light-primary transition-colors p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-start justify-between gap-gutter-md">
+                  <div>
+                    <h3 class="font-title text-title-md text-light-on-surface">Michelin Guide Hotel Platform</h3>
+                    <span class="font-label text-label-md text-accent">Grails · Groovy · Algolia · Hotel API</span>
+                  </div>
+                  <span class="shrink-0 bg-light-surface border border-light-outline-variant rounded-full px-3 py-1 font-label text-label-sm text-light-primary">Michelin EU</span>
+                </div>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Discovering and booking Michelin-recommended hotels across Europe. Fast location-based search via Algolia, hotel API integration for live availability, and curated editorial listings.</p>
+              </div>
+              <footer class="pt-gutter-md border-t border-light-outline-variant">
+                <span class="font-label text-label-md text-light-tertiary">Fairtech Pte. Ltd. · Singapore</span>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 02 · Case studies -->
+      <section id="case-studies" class="w-full bg-light-surface-container border-b border-light-outline-variant px-page-margin lg:px-gutter-xl py-section">
+        <div class="max-w-6xl mx-auto flex flex-col gap-gutter-lg">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div>
+              <span class="font-label text-label-md text-accent">02 · Deep Dives</span>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface mt-1">Stories Behind the Code</h2>
+            </div>
+            <div class="flex flex-wrap items-center gap-gutter-sm" role="tablist" aria-label="Select case study">
+              <button type="button" role="tab" id="tab-study-cost" aria-selected="true" aria-controls="panel-study-cost" tabindex="0" class="study-tab rounded-full bg-light-primary text-light-on-primary font-body font-semibold text-body-sm px-4 py-2 transition-colors duration-state-change">01. Cost Estimate</button>
+              <button type="button" role="tab" id="tab-study-mr" aria-selected="false" aria-controls="panel-study-mr" tabindex="-1" class="study-tab rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface-variant hover:text-light-on-surface font-body text-body-sm px-4 py-2 transition-colors duration-state-change">02. MR Digital</button>
+              <button type="button" role="tab" id="tab-study-taxi" aria-selected="false" aria-controls="panel-study-taxi" tabindex="-1" class="study-tab rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface-variant hover:text-light-on-surface font-body text-body-sm px-4 py-2 transition-colors duration-state-change">03. Taxibook</button>
+            </div>
+          </div>
+
+          <!-- Cost Estimate -->
+          <div id="panel-study-cost" role="tabpanel" aria-labelledby="tab-study-cost" class="study-panel flex flex-col gap-gutter-lg">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-md">
+              <div class="lg:col-span-4 bg-light-surface border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md uppercase text-light-error">The Challenge</span>
+                <p class="font-body text-body-sm text-light-on-surface-variant leading-relaxed">Project cost estimates in the EPC department were built by hand in Excel. One estimate could take months, and the numbers were hard to reuse or review.</p>
+              </div>
+              <div class="lg:col-span-4 bg-light-surface border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md uppercase text-light-tertiary">How I Solved It</span>
+                <p class="font-body text-body-sm text-light-on-surface-variant leading-relaxed">Built a Laravel web app with WBS breakdowns by discipline, volume and cost structure, plus the Indonesian Calendar API for working-day planning. I owned it end to end, from specs with managers to deployment and user training.</p>
+              </div>
+              <div class="lg:col-span-4 bg-light-surface border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md uppercase text-light-primary">The Outcome</span>
+                <p class="font-body text-body-sm text-light-on-surface leading-relaxed">The estimation cycle went from months to days, and department process efficiency rose from 17% to 78%.</p>
+              </div>
+            </div>
+            <div class="bg-light-surface border border-light-outline-variant rounded-lg p-gutter-lg">
+              <div class="grid grid-cols-12 gap-gutter-sm pb-gutter-sm border-b border-light-outline-variant">
+                <span class="col-span-6 font-label text-label-md uppercase text-light-on-surface-variant">Metric</span>
+                <span class="col-span-3 font-label text-label-md uppercase text-light-on-surface-variant text-right">Before</span>
+                <span class="col-span-3 font-label text-label-md uppercase text-light-primary text-right">Shipped</span>
+              </div>
+              <div class="grid grid-cols-12 gap-gutter-sm py-gutter-sm border-b border-light-outline-variant items-center">
+                <span class="col-span-6 font-body text-body-sm text-light-on-surface">EPC process efficiency</span>
+                <span class="col-span-3 font-body text-body-sm text-light-on-surface-variant text-right tabular-nums">17%</span>
+                <span class="col-span-3 font-body text-body-sm text-accent text-right tabular-nums">78%</span>
+              </div>
+              <div class="grid grid-cols-12 gap-gutter-sm pt-gutter-sm items-center">
+                <span class="col-span-6 font-body text-body-sm text-light-on-surface">Time to produce an estimate</span>
+                <span class="col-span-3 font-body text-body-sm text-light-on-surface-variant text-right">Months</span>
+                <span class="col-span-3 font-body text-body-sm text-light-primary text-right">Days</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- MR Digital -->
+          <div id="panel-study-mr" role="tabpanel" aria-labelledby="tab-study-mr" hidden class="study-panel flex flex-col gap-gutter-lg">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-md">
+              <div class="lg:col-span-4 bg-light-surface border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md uppercase text-light-error">The Challenge</span>
+                <p class="font-body text-body-sm text-light-on-surface-variant leading-relaxed">Material requisitions pass through many sign-off stages before materials ship. Nobody had one place to see where an MR was stuck or who had to act next.</p>
+              </div>
+              <div class="lg:col-span-4 bg-light-surface border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md uppercase text-light-tertiary">How I Solved It</span>
+                <p class="font-body text-body-sm text-light-on-surface-variant leading-relaxed">ASP.NET Core 8 MVC with EF Core and SQL Server. Routing picks real users for each stage, a value threshold adds a higher-level approver, and per-user permissions, acting approvers and Windows sign-in fit how the site already works.</p>
+              </div>
+              <div class="lg:col-span-4 bg-light-surface border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md uppercase text-light-primary">The Outcome</span>
+                <p class="font-body text-body-sm text-light-on-surface leading-relaxed">Every MR has a live status and an audit trail. Approvers work from one inbox with a daily digest, and requesters can see exactly where each request is waiting.</p>
+              </div>
+            </div>
+            <div class="bg-light-surface border border-light-outline-variant rounded-lg p-gutter-lg">
+              <div class="grid grid-cols-12 gap-gutter-sm pb-gutter-sm border-b border-light-outline-variant">
+                <span class="col-span-6 font-label text-label-md uppercase text-light-on-surface-variant">Area</span>
+                <span class="col-span-3 font-label text-label-md uppercase text-light-on-surface-variant text-right">Before</span>
+                <span class="col-span-3 font-label text-label-md uppercase text-light-primary text-right">Shipped</span>
+              </div>
+              <div class="grid grid-cols-12 gap-gutter-sm py-gutter-sm border-b border-light-outline-variant items-center">
+                <span class="col-span-6 font-body text-body-sm text-light-on-surface">MR status visibility</span>
+                <span class="col-span-3 font-body text-body-sm text-light-on-surface-variant text-right">Ask around</span>
+                <span class="col-span-3 font-body text-body-sm text-accent text-right">Live, per stage</span>
+              </div>
+              <div class="grid grid-cols-12 gap-gutter-sm py-gutter-sm border-b border-light-outline-variant items-center">
+                <span class="col-span-6 font-body text-body-sm text-light-on-surface">Pending approvals</span>
+                <span class="col-span-3 font-body text-body-sm text-light-on-surface-variant text-right">Scattered</span>
+                <span class="col-span-3 font-body text-body-sm text-light-primary text-right">One inbox + digest</span>
+              </div>
+              <div class="grid grid-cols-12 gap-gutter-sm pt-gutter-sm items-center">
+                <span class="col-span-6 font-body text-body-sm text-light-on-surface">Audit trail</span>
+                <span class="col-span-3 font-body text-body-sm text-light-on-surface-variant text-right">None</span>
+                <span class="col-span-3 font-body text-body-sm text-light-on-surface text-right">Full activity log</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Taxibook -->
+          <div id="panel-study-taxi" role="tabpanel" aria-labelledby="tab-study-taxi" hidden class="study-panel flex flex-col gap-gutter-lg">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-md">
+              <div class="lg:col-span-4 bg-light-surface border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md uppercase text-light-error">The Challenge</span>
+                <p class="font-body text-body-sm text-light-on-surface-variant leading-relaxed">Company transport at the Sorowako site ran on a whiteboard and verbal requests, which led to miscommunication and double bookings.</p>
+              </div>
+              <div class="lg:col-span-4 bg-light-surface border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md uppercase text-light-tertiary">How I Solved It</span>
+                <p class="font-body text-body-sm text-light-on-surface-variant leading-relaxed">A mobile-first Next.js app on Supabase and Vercel: staff book from their phone, coordinators assign drivers on a live map, and fleet managers see every vehicle and trip.</p>
+              </div>
+              <div class="lg:col-span-4 bg-light-surface border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md uppercase text-light-primary">The Outcome</span>
+                <p class="font-body text-body-sm text-light-on-surface leading-relaxed">No more double bookings from verbal requests, live GPS tracking, and a digital record of every trip. <a href="https://taxibook-app.vercel.app/" target="_blank" rel="noopener" class="text-light-primary underline">Try the live demo ↗</a></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 03 · Experience -->
+      <section id="experience" class="w-full bg-light-surface border-b border-light-outline-variant px-page-margin lg:px-gutter-xl py-section">
+        <div class="max-w-6xl mx-auto flex flex-col gap-gutter-xl">
+          <div class="border-b border-light-outline-variant pb-gutter-lg">
+            <span class="font-label text-label-md text-light-primary">03 · Career</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface mt-1">Where I've Worked</h2>
+          </div>
+
+          <div class="flex flex-col gap-gutter-md">
+            <article class="bg-light-surface-container border border-light-outline-variant rounded-lg p-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-md items-start">
+              <div class="lg:col-span-3 flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md text-light-primary tabular-nums">Jan 2022 — Present</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant">Sorowako, Indonesia</span>
+                <span class="inline-block w-fit rounded-full bg-teal-tint text-light-primary px-3 py-0.5 font-label text-label-sm mt-1">Mining · Enterprise</span>
+              </div>
+              <div class="lg:col-span-9 flex flex-col gap-gutter-md">
+                <div class="flex flex-wrap items-baseline justify-between gap-gutter-sm">
+                  <h3 class="font-headline text-headline-md text-light-on-surface">IT Software Engineer — PT Vale Indonesia Tbk.</h3>
+                  <span class="font-label text-label-md text-accent">Laravel · ASP.NET · React</span>
+                </div>
+                <p class="font-body text-body-sm text-light-on-surface-variant max-w-prose">Digitizing manual business workflows into web applications for the Engineering &amp; Project Services department, and working directly with managers to turn specs into business-aligned tools delivered on schedule.</p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                  <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-1">
+                    <span class="font-label text-label-sm uppercase text-accent">Delivery</span>
+                    <p class="font-body text-body-sm text-light-on-surface">Raised process cycle efficiency from 17% to 78%. Migrated a full Laravel + MySQL system to .NET + MSSQL on Windows Server / IIS.</p>
+                  </div>
+                  <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-1">
+                    <span class="font-label text-label-sm uppercase text-light-primary">Operations</span>
+                    <p class="font-body text-body-sm text-light-on-surface">Runs Docker-based production servers, Kibana log monitoring and query optimization, and trains users on every new application.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="bg-light-surface-container border border-light-outline-variant rounded-lg p-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-md items-start">
+              <div class="lg:col-span-3 flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md text-light-on-surface tabular-nums">May 2019 — Aug 2021</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant">Singapore (Remote)</span>
+                <span class="inline-block w-fit rounded-full bg-coral-tint text-light-error px-3 py-0.5 font-label text-label-sm mt-1">Agency · International</span>
+              </div>
+              <div class="lg:col-span-9 flex flex-col gap-gutter-md">
+                <div class="flex flex-wrap items-baseline justify-between gap-gutter-sm">
+                  <h3 class="font-headline text-headline-md text-light-on-surface">Software Engineer — Fairtech Pte. Ltd.</h3>
+                  <span class="font-label text-label-md text-accent">Java · Groovy / Grails · Algolia</span>
+                </div>
+                <p class="font-body text-body-sm text-light-on-surface-variant max-w-prose">Built and maintained backends for Canon Asia and Guide Michelin Europe, high-traffic international platforms, in an Agile / Scrum team across time zones. Completed 100+ Jira tickets covering features, bug fixes and performance work, and integrated Algolia search across enterprise web properties.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="bg-light-surface-container border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-md uppercase text-light-on-surface-variant mb-1">Education, Skills &amp; Awards</span>
+            <div class="grid grid-cols-12 gap-gutter-sm py-gutter-sm border-b border-light-outline-variant items-center">
+              <span class="col-span-4 sm:col-span-3 font-label text-label-md text-light-on-surface-variant">Education</span>
+              <span class="col-span-8 sm:col-span-6 font-body text-body-sm text-light-on-surface">B.Eng. Informatics Engineering — Hasanuddin University</span>
+              <span class="hidden sm:block sm:col-span-3 font-label text-label-md text-light-on-surface-variant text-right tabular-nums">2014–2019 · GPA 3.50</span>
+            </div>
+            <div class="grid grid-cols-12 gap-gutter-sm py-gutter-sm border-b border-light-outline-variant items-center">
+              <span class="col-span-4 sm:col-span-3 font-label text-label-md text-light-on-surface-variant">Backend</span>
+              <span class="col-span-8 sm:col-span-9 font-body text-body-sm text-light-on-surface">PHP / Laravel, .NET / ASP.NET, Java, Groovy / Grails, Node.js</span>
+            </div>
+            <div class="grid grid-cols-12 gap-gutter-sm py-gutter-sm border-b border-light-outline-variant items-center">
+              <span class="col-span-4 sm:col-span-3 font-label text-label-md text-light-on-surface-variant">Frontend</span>
+              <span class="col-span-8 sm:col-span-9 font-body text-body-sm text-light-on-surface">React, Next.js, Inertia, jQuery, JavaScript, HTML/CSS</span>
+            </div>
+            <div class="grid grid-cols-12 gap-gutter-sm py-gutter-sm border-b border-light-outline-variant items-center">
+              <span class="col-span-4 sm:col-span-3 font-label text-label-md text-light-on-surface-variant">Data &amp; Ops</span>
+              <span class="col-span-8 sm:col-span-9 font-body text-body-sm text-light-on-surface">MySQL, MSSQL, Supabase, Docker, Windows Server / IIS, Git, Kibana, Algolia, Pusher, AWS</span>
+            </div>
+            <div class="grid grid-cols-12 gap-gutter-sm py-gutter-sm border-b border-light-outline-variant items-center">
+              <span class="col-span-4 sm:col-span-3 font-label text-label-md text-light-on-surface-variant">Awards</span>
+              <span class="col-span-8 sm:col-span-9 font-body text-body-sm text-light-on-surface">3rd Place Hackathon · 2nd Place Web Design · Assistant Lecturer, Web Programming</span>
+            </div>
+            <div class="grid grid-cols-12 gap-gutter-sm pt-gutter-sm items-center">
+              <span class="col-span-4 sm:col-span-3 font-label text-label-md text-light-on-surface-variant">Languages</span>
+              <span class="col-span-8 sm:col-span-9 font-body text-body-sm text-light-on-surface">Indonesian (native) · English (fluent)</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 04 · Contact -->
+      <section id="contact" class="w-full bg-light-surface-container px-page-margin lg:px-gutter-xl py-section">
+        <div class="max-w-4xl mx-auto flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-primary">04 · Say Hello</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">Let's build something together</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Open to new opportunities, collaborations, or a chat about software. Reach out anytime.</p>
+          </div>
+
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md border border-light-outline-variant bg-light-surface rounded-lg p-gutter-lg">
+            <div>
+              <span class="font-body text-body-sm text-light-on-surface-variant">Write me directly</span>
+              <a href="mailto:alriefqy@gmail.com" class="block font-headline text-headline-md text-light-on-surface hover:text-light-primary mt-1">alriefqy@gmail.com</a>
+            </div>
+            <button type="button" id="copy-email-btn" class="inline-flex items-center justify-center gap-gutter-sm rounded-full border border-light-outline-variant bg-light-surface-container px-5 py-3 font-body text-body-sm font-medium text-light-primary hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">content_copy</span>
+              <span id="copy-email-label">Copy Email</span>
+            </button>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md">
+            <a href="https://wa.me/628998894496" target="_blank" rel="noopener" class="bg-light-surface border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-xs hover:border-light-primary transition-colors">
+              <span class="font-label text-label-md uppercase text-light-on-surface-variant">WhatsApp</span>
+              <span class="font-body text-body-sm font-medium text-light-on-surface">+62 899 889 4496</span>
+            </a>
+            <a href="https://www.linkedin.com/in/al-riefqy-dasmito-190359b8/" target="_blank" rel="noopener" class="bg-light-surface border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-xs hover:border-light-primary transition-colors">
+              <span class="font-label text-label-md uppercase text-light-on-surface-variant">LinkedIn</span>
+              <span class="font-body text-body-sm font-medium text-light-on-surface">Al Riefqy Dasmito</span>
+            </a>
+            <a href="https://github.com/alriefqyd" target="_blank" rel="noopener" class="bg-light-surface border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-xs hover:border-light-primary transition-colors">
+              <span class="font-label text-label-md uppercase text-light-on-surface-variant">GitHub</span>
+              <span class="font-body text-body-sm font-medium text-light-on-surface">github.com/alriefqyd</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="w-full border-t border-light-outline-variant bg-light-surface px-page-margin lg:px-gutter-xl py-gutter-lg">
+      <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-gutter-md font-body text-body-sm text-light-on-surface-variant">
+        <span>© <span id="yr">2026</span> Al Riefqy Dasmito · Software Engineer</span>
+        <div class="flex items-center gap-gutter-lg">
+          <a href="https://github.com/alriefqyd" target="_blank" rel="noopener" class="hover:text-light-primary transition-colors">GitHub</a>
+          <a href="https://www.linkedin.com/in/al-riefqy-dasmito-190359b8/" target="_blank" rel="noopener" class="hover:text-light-primary transition-colors">LinkedIn</a>
+          <a href="assets/Resume Al 2025.pdf" download class="hover:text-light-primary transition-colors">Resume PDF</a>
+        </div>
       </div>
-    </div>
+    </footer>
   </div>
-</section>
 
-<!-- PROJECTS -->
-<section id="projects">
-  <div class="ey">Portfolio</div>
-  <h2 class="sh">Featured <span>Projects</span></h2>
-  <div class="sr"></div>
-  <p class="ssub">Real-world enterprise systems built for demanding environments — from cost management to international hospitality platforms.</p>
-  <div class="pgrid">
-
-    <div class="pc pc-featured vale reveal">
-      <div class="pt" onclick='openLightbox(["assets/Cost Estimate.png"], 0)'>
-        <img src="assets/Cost Estimate.png" alt="Cost Estimate System"
-          onerror="this.style.display='none';this.parentElement.innerHTML='<div style=\'width:100%;height:100%;display:flex;align-items:center;justify-content:center;background:var(--blue-pale);font-size:3rem\'>📊</div>'"/>
-        <div class="pt-overlay"></div>
-        <div class="pt-zoom">🔍</div>
-        <div class="pt-badge">PT VALE INDONESIA</div>
-        <div class="pt-num">01</div>
-      </div>
-      <div class="pb">
-        <div class="ptitle">Web-Based Cost Estimate System</div>
-        <div class="pdesc">Fully digitized project cost estimation platform replacing a legacy Excel-based workflow. Integrates Indonesian Calendar API, and provides real-time WBS breakdowns by discipline, volume, and cost structure (labor, tools, material).</div>
-        <div class="pimpact">▸ Process efficiency: 17% → 78% in EPC department</div>
-        <button class="demo-btn" onclick="openDemoModal()">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
-          Watch Demo
-        </button>
-        <div class="pstack"><span class="tag">Laravel</span><span class="tag">jQuery</span><span class="tag">MySQL</span><span class="tag">HTML/CSS</span></div>
+  <!-- Screenshot lightbox -->
+  <dialog id="lightbox" class="bg-transparent p-0 max-w-[95vw] backdrop:bg-black/80" aria-label="Project screenshot">
+    <div class="relative flex flex-col items-center gap-gutter-sm">
+      <img id="lightbox-img" src="" alt="" class="max-w-[95vw] max-h-[85vh] rounded-md">
+      <div class="flex items-center gap-gutter-md text-white font-label text-label-md">
+        <button type="button" id="lb-prev" class="rounded-full bg-white/15 hover:bg-white/30 px-4 py-2" aria-label="Previous screenshot">‹</button>
+        <span id="lb-count"></span>
+        <button type="button" id="lb-next" class="rounded-full bg-white/15 hover:bg-white/30 px-4 py-2" aria-label="Next screenshot">›</button>
+        <button type="button" id="lb-close" class="rounded-full bg-white/15 hover:bg-white/30 px-4 py-2">Close ✕</button>
       </div>
     </div>
+  </dialog>
 
-    <div class="pc vale reveal d1">
-      <div class="pt" onclick='openLightbox(["assets/Risk Ranking BC Submission.png"], 0)'>
-        <img src="assets/Risk Ranking BC Submission.png" alt="Capital Budget Proposal"
-          onerror="this.style.display='none';this.parentElement.innerHTML='<div style=\'width:100%;height:100%;display:flex;align-items:center;justify-content:center;background:var(--teal-pale);font-size:3rem\'>📈</div>'"/>
-        <div class="pt-overlay"></div>
-        <div class="pt-zoom">🔍</div>
-        <div class="pt-badge">PT VALE INDONESIA</div>
-        <div class="pt-num">02</div>
-      </div>
-      <div class="pb">
-        <div class="ptitle">Capital Budget Proposal System (5-Year)</div>
-        <div class="pdesc">Company-wide platform for submitting and tracking 5-year Capital Budget proposals across all operational areas. Helped management consolidate and review investment data with interactive charts, risk matrix, and cost estimate overlays.</div>
-        <div class="pimpact">▸ Helped management gather & review capital investment decisions</div>
-        <div class="pstack"><span class="tag">ASP.NET</span><span class="tag">Chart.js</span><span class="tag">Jquery</span><span class="tag">MS SQL</span></div>
-      </div>
-    </div>
+  <script>
+    (function () {
+      document.getElementById('yr').textContent = new Date().getFullYear();
+      document.getElementById('badge-year').textContent = new Date().getFullYear();
 
-    <div class="pc vale reveal d2">
-      <div class="pt" onclick='openLightbox(["assets/Instrument Index.png"], 0)'>
-        <img src="assets/Instrument Index.png" alt="INSTALL Platform"
-          onerror="this.style.display='none';this.parentElement.innerHTML='<div style=\'width:100%;height:100%;display:flex;align-items:center;justify-content:center;background:var(--blue-pale);font-size:3rem\'>🔧</div>'"/>
-        <div class="pt-overlay"></div>
-        <div class="pt-zoom">🔍</div>
-        <div class="pt-badge">PT VALE INDONESIA</div>
-        <div class="pt-num">03</div>
-      </div>
-      <div class="pb">
-        <div class="ptitle">INSTALL – Instrument Index Platform</div>
-        <div class="pdesc">Centralized platform to request and manage instrument loop numbers for P&ID drawings. Prevents duplicate assignments and includes field scanning compatibility for validation during commissioning and inspection.</div>
-        <div class="pimpact">▸ Standardized instrument data across all operational areas</div>
-        <div class="pstack"><span class="tag">Laravel</span><span class="tag">React</span><span class="tag">Filament</span><span class="tag">jQuery</span><span class="tag">MySQL</span></div>
-      </div>
-    </div>
+      // 1. Lanyard swing + drag + flip
+      const pivot = document.getElementById('lanyard-pivot');
+      const flipper = document.getElementById('badge-flipper');
+      const flipBtn = document.getElementById('flip-badge-btn');
+      const heroSection = pivot ? pivot.closest('section') : null;
+      let angle = 0, velocity = 0, isDragging = false, startX = 0, dragMoved = false, time = 0;
+      const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-    <div class="pc vale reveal">
-      <div class="pt" onclick='openLightbox(["assets/Capital Forecasting.png"], 0)'>
-        <img src="assets/Capital Forecasting.png" alt="Budget Dashboard"
-          onerror="this.style.display='none';this.parentElement.innerHTML='<div style=\'width:100%;height:100%;display:flex;align-items:center;justify-content:center;background:var(--teal-pale);font-size:3rem\'>📉</div>'"/>
-        <div class="pt-overlay"></div>
-        <div class="pt-zoom">🔍</div>
-        <div class="pt-badge">PT VALE INDONESIA</div>
-        <div class="pt-num">04</div>
-      </div>
-      <div class="pb">
-        <div class="ptitle">Capital Budget Distribution Dashboard</div>
-        <div class="pdesc">Real-time dashboard for capital investment allocation 2025–2029. Compares approved vs planned budgets with auto-count logic. Live updates via Pusher, interactive data grid via Ag Grid.</div>
-        <div class="pimpact">▸ Prevents over-budgeting in sustaining investment management</div>
-        <div class="pstack"><span class="tag">Laravel</span><span class="tag">React</span><span class="tag">Inertia</span><span class="tag">Ag Grid</span><span class="tag">Pusher</span><span class="tag">MySQL</span></div>
-      </div>
-    </div>
+      function animateLanyard() {
+        time += 0.028;
+        if (!isDragging) {
+          const targetAngle = reducedMotion ? 0 : Math.sin(time) * 1.6;
+          velocity = (velocity + (targetAngle - angle) * 0.085) * 0.91;
+          angle += velocity;
+        }
+        pivot.style.transform = 'rotate(' + angle.toFixed(3) + 'deg)';
+        requestAnimationFrame(animateLanyard);
+      }
 
-    <div class="pc fairtech reveal d1">
-      <div class="pt" onclick='openLightbox(["https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=1600&q=80&auto=format&fit=crop"], 0)'>
-        <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=800&q=80&auto=format&fit=crop" alt="Canon CPS"
-          onerror="this.style.display='none';this.parentElement.innerHTML='<div style=\'width:100%;height:100%;display:flex;align-items:center;justify-content:center;background:var(--blue-pale);font-size:3rem\'>📷</div>'"/>
-        <div class="pt-overlay"></div>
-        <div class="pt-zoom">🔍</div>
-        <div class="pt-badge">FAIRTECH / CANON ASIA</div>
-        <div class="pt-num">05</div>
-      </div>
-      <div class="pb">
-        <div class="ptitle">Canon Professional Service (CPS) Platform</div>
-        <div class="pdesc">Online membership management for Canon's professional photographer services across Asia. Benefit comparison (Gold/Silver), product registration, priority repair tracking, discounts, and free service entitlements.</div>
-        <div class="pimpact">▸ Enhanced support infrastructure for pro photographers in Asia</div>
-        <div class="pstack"><span class="tag">Java</span><span class="tag">Grails</span><span class="tag">Groovy</span><span class="tag">jQuery</span><span class="tag">Kibana</span><span class="tag">MySQL</span></div>
-      </div>
-    </div>
+      if (pivot) {
+        requestAnimationFrame(animateLanyard);
+        if (!reducedMotion) velocity = 1.4;
+        pivot.addEventListener('pointerdown', function (e) {
+          isDragging = true; dragMoved = false; startX = e.clientX;
+          pivot.setPointerCapture(e.pointerId);
+        });
+        pivot.addEventListener('pointermove', function (e) {
+          if (!isDragging) return;
+          const dx = e.clientX - startX;
+          if (Math.abs(dx) > 4) dragMoved = true;
+          angle = Math.max(-14, Math.min(14, dx * 0.11));
+          velocity = dx * 0.015;
+        });
+        function releaseDrag() {
+          if (!isDragging) return;
+          isDragging = false;
+          if (!dragMoved) toggleFlip();
+        }
+        pivot.addEventListener('pointerup', releaseDrag);
+        pivot.addEventListener('pointercancel', releaseDrag);
+        if (heroSection && !reducedMotion) {
+          heroSection.addEventListener('pointermove', function (e) {
+            if (isDragging) return;
+            const rect = heroSection.getBoundingClientRect();
+            velocity += (((e.clientX - rect.left) / rect.width) - 0.5) * 0.045;
+          });
+        }
+      }
 
-    <div class="pc fairtech reveal d2">
-      <div class="pt" onclick='openLightbox(["https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1600&q=80&auto=format&fit=crop"], 0)'>
-        <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800&q=80&auto=format&fit=crop" alt="Michelin Guide"
-          onerror="this.style.display='none';this.parentElement.innerHTML='<div style=\'width:100%;height:100%;display:flex;align-items:center;justify-content:center;background:var(--teal-pale);font-size:3rem\'>🏨</div>'"/>
-        <div class="pt-overlay"></div>
-        <div class="pt-zoom">🔍</div>
-        <div class="pt-badge">FAIRTECH / MICHELIN</div>
-        <div class="pt-num">06</div>
-      </div>
-      <div class="pb">
-        <div class="ptitle">Michelin Guide Hotel Platform</div>
-        <div class="pdesc">Web platform for discovering and booking Michelin-recommended hotels across Europe. Fast location-based search via Algolia, hotel API integration for live availability, and curated editorial listings.</div>
-        <div class="pimpact">▸ Improved user discovery and search performance at European scale</div>
-        <div class="pstack"><span class="tag">Grails</span><span class="tag">Groovy</span><span class="tag">jQuery</span><span class="tag">Algolia</span><span class="tag">Hotel API</span><span class="tag">MySQL</span></div>
-      </div>
-    </div>
+      const frontFace = document.getElementById('badge-face-front');
+      const backFace = document.getElementById('badge-face-back');
+      function toggleFlip() {
+        const flipped = flipper.classList.toggle('is-flipped');
+        frontFace.hidden = flipped;
+        backFace.hidden = !flipped;
+      }
+      flipBtn.addEventListener('click', toggleFlip);
 
-    <div class="pc vale reveal">
-      <div class="pt" onclick='openLightbox(["assets/Taxibook.png","assets/Taxibook New Booking.png","assets/Taxibook Map Picker.png","assets/Taxibook Dispatch Board.png","assets/Taxibook Fleet Management.png","assets/Taxibook Trip Report.png"], 0)'>
-        <img src="assets/Taxibook.png" alt="Taxibook Staff Transport App"
-          onerror="this.style.display='none';this.parentElement.innerHTML='<div style=\'width:100%;height:100%;display:flex;align-items:center;justify-content:center;background:var(--blue-pale);font-size:3rem\'>🚕</div>'"/>
-        <div class="pt-overlay"></div>
-        <div class="pt-zoom">🔍</div>
-        <div class="pt-badge">PT VALE INDONESIA</div>
-        <div class="pt-num">07</div>
-        <div class="pt-gallery">🖼 6 screens</div>
-      </div>
-      <div class="pb">
-        <div class="ptitle">Taxibook – Staff Transport Booking &amp; Dispatch</div>
-        <div class="pdesc">Mobile-first booking and dispatch platform replacing the old whiteboard-and-verbal-request system for company transport at PT Vale's Sorowako site. Staff book trips directly from their phone, coordinators assign drivers on a live map, and fleet managers track every vehicle and trip in real time.</div>
-        <div class="pimpact">▸ Eliminates miscommunication &amp; double-bookings from manual whiteboard requests with live GPS tracking &amp; digital trip records</div>
-        <a class="demo-btn" href="https://taxibook-app.vercel.app/" target="_blank" rel="noopener">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-          View Live Demo
-        </a>
-        <div class="pstack"><span class="tag">Next.js</span><span class="tag">React</span><span class="tag">Supabase</span><span class="tag">Vercel</span></div>
-      </div>
-    </div>
+      // 2. Project filter tabs
+      const ACTIVE = 'rounded-full bg-light-primary text-light-on-primary font-body font-semibold text-body-sm px-4 py-2 transition-colors duration-state-change';
+      const filterTabs = document.querySelectorAll('.project-filter-tab');
+      const projectCards = document.querySelectorAll('.project-card');
+      filterTabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          const filter = tab.getAttribute('data-filter');
+          filterTabs.forEach(function (t) {
+            const active = t === tab;
+            t.setAttribute('aria-selected', active ? 'true' : 'false');
+            t.className = 'project-filter-tab ' + (active ? ACTIVE : 'rounded-full bg-light-surface-container border border-light-outline-variant text-light-on-surface-variant hover:text-light-on-surface font-body text-body-sm px-4 py-2 transition-colors duration-state-change');
+          });
+          projectCards.forEach(function (card) {
+            card.style.display = (filter === 'all' || card.getAttribute('data-category') === filter) ? 'flex' : 'none';
+          });
+        });
+      });
 
-  </div>
-</section>
+      // 3. Case study tabs + "Read story" links
+      const studyTabs = document.querySelectorAll('.study-tab');
+      const studyPanels = document.querySelectorAll('.study-panel');
+      function activateStudy(panelId) {
+        studyTabs.forEach(function (t) {
+          const active = t.getAttribute('aria-controls') === panelId;
+          t.setAttribute('aria-selected', active ? 'true' : 'false');
+          t.setAttribute('tabindex', active ? '0' : '-1');
+          t.className = 'study-tab ' + (active ? ACTIVE : 'rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface-variant hover:text-light-on-surface font-body text-body-sm px-4 py-2 transition-colors duration-state-change');
+        });
+        studyPanels.forEach(function (p) { p.hidden = p.id !== panelId; });
+      }
+      studyTabs.forEach(function (tab) {
+        tab.addEventListener('click', function () { activateStudy(tab.getAttribute('aria-controls')); });
+      });
+      document.querySelectorAll('.case-trigger').forEach(function (link) {
+        link.addEventListener('click', function () { activateStudy(link.getAttribute('data-study')); });
+      });
 
-<!-- SKILLS -->
-<section id="skills">
-  <div class="ey">Technical Expertise</div>
-  <h2 class="sh">Skills &amp; <span>Technologies</span></h2>
-  <div class="sr"></div>
-  <div class="sgrid">
-    <div class="sg reveal"><div class="sgh"><div class="sgi">💻</div><div class="sgt">Backend Languages</div></div><div class="pw"><span class="pill pb1">Java</span><span class="pill pb1">PHP</span><span class="pill pb1">.NET / ASP.NET</span><span class="pill pb3">Groovy</span><span class="pill pb3">Node.js</span></div></div>
-    <div class="sg reveal d1"><div class="sgh"><div class="sgi">🌐</div><div class="sgt">Frontend & Frameworks</div></div><div class="pw"><span class="pill pb2">React JS</span><span class="pill pb2">Laravel</span><span class="pill pb3">jQuery</span><span class="pill pb3">JavaScript</span><span class="pill pb3">Grails</span><span class="pill pb3">Inertia</span><span class="pill pb3">HTML/CSS</span></div></div>
-    <div class="sg reveal d2"><div class="sgh"><div class="sgi">🗄️</div><div class="sgt">Databases</div></div><div class="pw"><span class="pill pb1">MySQL</span><span class="pill pb1">MSSQL</span><span class="pill pb3">Query Optimization</span><span class="pill pb3">DB Administration</span></div></div>
-    <div class="sg reveal"><div class="sgh"><div class="sgi">🚀</div><div class="sgt">DevOps & Tools</div></div><div class="pw"><span class="pill pb2">Docker</span><span class="pill pb2">Windows Server/IIS</span><span class="pill pb3">Git</span><span class="pill pb3">Kibana</span><span class="pill pb3">Algolia</span><span class="pill pb3">Pusher</span><span class="pill pb3">AWS</span></div></div>
-    <div class="sg reveal d1"><div class="sgh"><div class="sgi">🤝</div><div class="sgt">Soft Skills</div></div><div class="pw"><span class="pill pb1">Agile / Scrum</span><span class="pill pb1">Project Mgmt</span><span class="pill pb3">Tech Training</span><span class="pill pb3">Leadership</span><span class="pill pb3">Stakeholder Comms</span></div></div>
-    <div class="sg reveal d2"><div class="sgh"><div class="sgi">🗣️</div><div class="sgt">Languages</div></div>
-      <div class="lbs">
-        <div class="lb"><span class="lb-n">Indonesian</span><div class="lb-tr"><div class="lb-fi" data-width="100"></div></div><span class="lb-lv">Native</span></div>
-        <div class="lb"><span class="lb-n">English</span><div class="lb-tr"><div class="lb-fi" data-width="85"></div></div><span class="lb-lv">Fluent</span></div>
-      </div>
-    </div>
-  </div>
-</section>
+      // 4. Copy email
+      const copyLabel = document.getElementById('copy-email-label');
+      document.getElementById('copy-email-btn').addEventListener('click', function () {
+        if (navigator.clipboard) navigator.clipboard.writeText('alriefqy@gmail.com').catch(function () {});
+        copyLabel.textContent = 'Copied!';
+        setTimeout(function () { copyLabel.textContent = 'Copy Email'; }, 1800);
+      });
 
-<!-- EDUCATION -->
-<section id="education">
-  <div class="ey">Education</div>
-  <h2 class="sh">Academic <span>Background</span></h2>
-  <div class="sr"></div>
-  <div class="edu-card reveal">
-    <div class="edu-icon">🎓</div>
-    <div>
-      <div class="edu-title">Bachelor of Engineering – Informatics Engineering (Computer Science)</div>
-      <div class="edu-meta">Hasanuddin University, Makassar, Indonesia · Aug 2014 – Mar 2019 · GPA 3.50</div>
-      <div class="edu-bs">
-        <span class="eb">GPA 3.50</span>
-        <span class="eb">Assistant Lecturer — Web Programming</span>
-        <span class="eb">🥉 3rd Place Hackathon</span>
-        <span class="eb">🥈 2nd Place Web Design</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section id="contact">
-  <div class="corb1"></div><div class="corb2"></div>
-  <div class="ci-wrap">
-    <div class="ey">Let's Connect</div>
-    <h2 class="sh">Get in <span>Touch</span></h2>
-    <div class="sr"></div>
-    <p class="csub">Open to new opportunities, interesting collaborations, or a conversation about software and technology. Reach out anytime.</p>
-    <div class="cgrid">
-      <a class="cc" href="mailto:alriefqy@gmail.com"><div class="cc-ic">✉️</div><div><div class="cc-lbl">Email</div><div class="cc-val">alriefqy@gmail.com</div></div></a>
-      <a class="cc" href="tel:+628998894496"><div class="cc-ic">📱</div><div><div class="cc-lbl">WhatsApp</div><div class="cc-val">+62 899 889 4496</div></div></a>
-      <a class="cc" href="https://www.linkedin.com/in/al-riefqy-dasmito-190359b8/" target="_blank" rel="noopener"><div class="cc-ic">💼</div><div><div class="cc-lbl">LinkedIn</div><div class="cc-val">Al Riefqy Dasmito</div></div></a>
-      <a class="cc" href="https://github.com/alriefqyd" target="_blank" rel="noopener"><div class="cc-ic">🐙</div><div><div class="cc-lbl">GitHub</div><div class="cc-val">github.com/alriefqyd</div></div></a>
-    </div>
-  </div>
-</section>
-
-<button id="backTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Back to top">↑</button>
-
-<!-- IMAGE LIGHTBOX -->
-<div class="lightbox-backdrop" id="lightbox" onclick="if(event.target===this)closeLightbox()">
-  <button class="lightbox-close" onclick="closeLightbox()" title="Close" aria-label="Close">✕</button>
-  <button class="lightbox-nav lightbox-prev" onclick="lightboxNav(-1)" title="Previous" aria-label="Previous image">‹</button>
-  <div class="lightbox-stage">
-    <img id="lightboxImg" src="" alt="Project screenshot"/>
-    <div class="lightbox-counter" id="lightboxCounter"></div>
-  </div>
-  <button class="lightbox-nav lightbox-next" onclick="lightboxNav(1)" title="Next" aria-label="Next image">›</button>
-</div>
-
-<footer>© <span id="yr"></span> Al Riefqy Dasmito · Software Engineer · Built with care.</footer>
-
-<script>
-  // Dynamic year
-  document.getElementById('yr').textContent = new Date().getFullYear();
-
-  // Scroll: progress bar + nav + back-to-top + active nav link
-  const progressBar = document.getElementById('progressBar');
-  const backTop = document.getElementById('backTop');
-  const secs = document.querySelectorAll('section[id]');
-  const navAs = document.querySelectorAll('.nav-links a:not(.nav-cv)');
-  window.addEventListener('scroll', () => {
-    const scrolled = window.scrollY;
-    const total = document.body.scrollHeight - window.innerHeight;
-    progressBar.style.width = (scrolled / total * 100) + '%';
-    document.getElementById('nav').classList.toggle('scrolled', scrolled > 30);
-    backTop.classList.toggle('show', scrolled > 500);
-    let cur = '';
-    secs.forEach(s => { if (scrolled >= s.offsetTop - 120) cur = s.id; });
-    navAs.forEach(a => { a.style.color = a.getAttribute('href') === `#${cur}` ? 'var(--blue)' : ''; });
-  });
-
-  // Reveal on scroll
-  const obs = new IntersectionObserver(entries => {
-    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); obs.unobserve(e.target); } });
-  }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
-  document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
-
-  // Animated counters
-  const countObs = new IntersectionObserver(entries => {
-    entries.forEach(e => {
-      if (!e.isIntersecting) return;
-      const el = e.target;
-      const target = +el.dataset.count;
-      const suffix = el.dataset.suffix || '';
-      const start = performance.now();
-      const duration = 1400;
-      const tick = now => {
-        const p = Math.min((now - start) / duration, 1);
-        const ease = 1 - Math.pow(1 - p, 3);
-        el.textContent = Math.round(ease * target) + suffix;
-        if (p < 1) requestAnimationFrame(tick);
-      };
-      requestAnimationFrame(tick);
-      countObs.unobserve(el);
-    });
-  }, { threshold: 0.6 });
-  document.querySelectorAll('[data-count]').forEach(el => countObs.observe(el));
-
-  // Hero card 3D tilt
-  const heroCard = document.querySelector('.hero-card');
-  if (heroCard) {
-    heroCard.addEventListener('mousemove', e => {
-      const r = heroCard.getBoundingClientRect();
-      const x = (e.clientX - r.left - r.width / 2) / (r.width / 2);
-      const y = (e.clientY - r.top - r.height / 2) / (r.height / 2);
-      heroCard.style.transform = `perspective(700px) rotateY(${x * 9}deg) rotateX(${-y * 9}deg) scale(1.02)`;
-      heroCard.style.boxShadow = `${-x * 12}px ${y * 12}px 48px rgba(77,142,245,0.28)`;
-    });
-    heroCard.addEventListener('mouseleave', () => {
-      heroCard.style.transform = '';
-      heroCard.style.boxShadow = '';
-    });
-  }
-
-  // Skill bar animation
-  const barObs = new IntersectionObserver(entries => {
-    entries.forEach(e => {
-      if (!e.isIntersecting) return;
-      const w = e.target.dataset.width;
-      if (w) { setTimeout(() => { e.target.style.width = w + '%'; }, 200); }
-      barObs.unobserve(e.target);
-    });
-  }, { threshold: 0.5 });
-  document.querySelectorAll('.lb-fi[data-width]').forEach(el => barObs.observe(el));
-
-  // Typewriter
-  const roles = [
-    'Software Engineer · Backend',
-    'Full-Stack Developer',
-    'Laravel · ASP.NET · Groovy · React',
-  ];
-  let ri = 0, ci = 0, deleting = false;
-  const typedEl = document.getElementById('typed-role');
-  function type() {
-    const cur = roles[ri];
-    if (!deleting) {
-      typedEl.textContent = cur.slice(0, ++ci);
-      if (ci === cur.length) { deleting = true; setTimeout(type, 2000); return; }
-    } else {
-      typedEl.textContent = cur.slice(0, --ci);
-      if (ci === 0) { deleting = false; ri = (ri + 1) % roles.length; }
-    }
-    setTimeout(type, deleting ? 38 : 72);
-  }
-  setTimeout(type, 900);
-
-  // Image lightbox
-  let lightboxImages = [];
-  let lightboxIndex = 0;
-  const lightboxEl = document.getElementById('lightbox');
-  const lightboxImgEl = document.getElementById('lightboxImg');
-  const lightboxCounterEl = document.getElementById('lightboxCounter');
-  const lightboxNavEls = document.querySelectorAll('.lightbox-nav');
-
-  function openLightbox(images, index) {
-    lightboxImages = images;
-    lightboxIndex = index || 0;
-    renderLightbox();
-    lightboxEl.classList.add('open');
-    document.body.style.overflow = 'hidden';
-  }
-  function closeLightbox() {
-    lightboxEl.classList.remove('open');
-    document.body.style.overflow = '';
-  }
-  function lightboxNav(dir) {
-    lightboxIndex = (lightboxIndex + dir + lightboxImages.length) % lightboxImages.length;
-    renderLightbox();
-  }
-  function renderLightbox() {
-    lightboxImgEl.src = lightboxImages[lightboxIndex];
-    const multi = lightboxImages.length > 1;
-    lightboxCounterEl.textContent = multi ? `${lightboxIndex + 1} / ${lightboxImages.length}` : '';
-    lightboxNavEls.forEach(b => b.style.display = multi ? 'flex' : 'none');
-  }
-  document.addEventListener('keydown', e => {
-    if (!lightboxEl.classList.contains('open')) return;
-    if (e.key === 'Escape') closeLightbox();
-    if (e.key === 'ArrowLeft') lightboxNav(-1);
-    if (e.key === 'ArrowRight') lightboxNav(1);
-  });
-</script>
+      // 5. Screenshot lightbox (multi-image gallery)
+      const lb = document.getElementById('lightbox');
+      const lbImg = document.getElementById('lightbox-img');
+      const lbCount = document.getElementById('lb-count');
+      const lbPrev = document.getElementById('lb-prev');
+      const lbNext = document.getElementById('lb-next');
+      let imgs = [], idx = 0;
+      function render() {
+        lbImg.src = imgs[idx];
+        lbImg.alt = 'Screenshot ' + (idx + 1) + ' of ' + imgs.length;
+        const multi = imgs.length > 1;
+        lbCount.textContent = multi ? (idx + 1) + ' / ' + imgs.length : '';
+        lbPrev.hidden = lbNext.hidden = !multi;
+      }
+      function step(d) { idx = (idx + d + imgs.length) % imgs.length; render(); }
+      document.querySelectorAll('.shot').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          imgs = JSON.parse(btn.getAttribute('data-images')); idx = 0; render(); lb.showModal();
+        });
+      });
+      lbPrev.addEventListener('click', function () { step(-1); });
+      lbNext.addEventListener('click', function () { step(1); });
+      document.getElementById('lb-close').addEventListener('click', function () { lb.close(); });
+      lb.addEventListener('click', function (e) { if (e.target === lb) lb.close(); });
+      lb.addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowLeft') step(-1);
+        if (e.key === 'ArrowRight') step(1);
+      });
+    })();
+  </script>
 </body>
 </html>
